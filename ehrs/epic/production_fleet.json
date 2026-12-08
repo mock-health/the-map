@@ -1,45 +1,45 @@
 {
   "ehr": "epic",
-  "captured_date": "2026-12-01",
+  "captured_date": "2026-12-08",
   "brands_bundle_source_url": "tests/golden/cross-vendor/epic-r4-endpoints-npd-augmented-2026-05-12.json",
   "brands_bundle_total_endpoints": 739,
   "harvest_summary": {
     "endpoints_attempted": 739,
-    "capstmt_fetched_ok": 579,
-    "capstmt_fetch_failed": 160,
-    "smart_config_fetched_ok": 581,
-    "smart_config_fetch_failed": 158,
+    "capstmt_fetched_ok": 578,
+    "capstmt_fetch_failed": 161,
+    "smart_config_fetched_ok": 580,
+    "smart_config_fetch_failed": 159,
     "failure_categories": {
-      "http_4xx_404": 126,
-      "dns": 84,
+      "http_4xx_404": 128,
+      "dns": 86,
       "http_5xx_503": 50,
       "connection": 22,
       "other": 17,
       "tls": 10,
       "http_4xx_400": 4,
-      "non_json": 4
+      "non_json": 2
     },
-    "wall_clock_seconds": 128.9,
+    "wall_clock_seconds": 80.4,
     "concurrency": 20
   },
   "software_distribution": {
-    "Epic May 2026": 347,
-    "Epic February 2026": 100,
-    "Epic August 2026": 77,
-    "Epic November 2025": 11,
+    "Epic May 2026": 354,
+    "Epic February 2026": 92,
+    "Epic August 2026": 83,
     "Epic February 2025": 10,
-    "Epic August 2025": 2,
+    "Epic November 2025": 6,
     "Epic May 2024": 1,
-    "Epic February 2023": 1
+    "Epic February 2023": 1,
+    "Epic August 2025": 1
   },
   "fhir_version_distribution": {
-    "4.0.1": 549
+    "4.0.1": 548
   },
   "capstmt_shape_clusters": [
     {
       "cluster_id": "epic-cluster-A",
       "modal": true,
-      "endpoint_count": 447,
+      "endpoint_count": 446,
       "shape_hash": "sha256:d3e0436ad1455a5b",
       "resources_advertised": [
         "Account",
@@ -152,8 +152,8 @@
         "us-core-specimen",
         "us-core-vital-signs"
       ],
-      "example_endpoint_id": "api.ccf.org_mu_api_FHIR_R4",
-      "example_endpoint_address": "https://api.ccf.org/mu/api/FHIR/R4/",
+      "example_endpoint_id": "api.baptist-health.org_Interconnect-FHIR_api_FHIR_R4",
+      "example_endpoint_address": "https://api.baptist-health.org/Interconnect-FHIR/api/FHIR/R4/",
       "endpoints": [
         {
           "endpoint_id": "epicproxy.ardenthealth.com_fhir_BSA_api_FHIR_R4",
@@ -267,11 +267,6 @@
           "managing_organization_name": "Acumen Physician Solutions, LLC."
         },
         {
-          "endpoint_id": "epwebapps.acpny.com_FHIRproxy_api_FHIR_R4",
-          "address": "https://epwebapps.acpny.com/FHIRproxy/api/FHIR/R4/",
-          "managing_organization_name": "AdvantageCare Physicians"
-        },
-        {
           "endpoint_id": "epicproxy.et0301.epichosted.com_FHIRProxyPRD_api_FHIR_R4",
           "address": "https://epicproxy.et0301.epichosted.com/FHIRProxyPRD/api/FHIR/R4/",
           "managing_organization_name": "ADVOCATE ILLINOIS MASONIC MEDICAL CENTER",
@@ -295,20 +290,6 @@
           "taxonomy": "207Y00000X",
           "identity_sources": [
             "npd",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "haiku-canto-prod.chmca.org_ARR-FHIR-PRD_api_FHIR_R4",
-          "address": "https://haiku-canto-prod.chmca.org/ARR-FHIR-PRD/api/FHIR/R4/",
-          "managing_organization_name": "Akron Children's Hospital",
-          "npi": "1942465752",
-          "ccn": "363303",
-          "state": "OH",
-          "city": "AKRON",
-          "taxonomy": "282NC2000X",
-          "identity_sources": [
-            "pos",
             "nppes"
           ]
         },
@@ -545,6 +526,11 @@
           ]
         },
         {
+          "endpoint_id": "erx.aspirus.org_FHIR_api_FHIR_R4",
+          "address": "https://erx.aspirus.org/FHIR/api/FHIR/R4/",
+          "managing_organization_name": "Aspirus"
+        },
+        {
           "endpoint_id": "epicproxy.et0905.epichosted.com_FHIRProxy_api_FHIR_R4",
           "address": "https://epicproxy.et0905.epichosted.com/FHIRProxy/api/FHIR/R4/",
           "managing_organization_name": "Atrium Health"
@@ -581,11 +567,6 @@
           "managing_organization_name": "Aurora Health Care - LiveWell"
         },
         {
-          "endpoint_id": "mobileprod.arcmd.com_FHIR_api_FHIR_R4",
-          "address": "https://mobileprod.arcmd.com/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Austin Regional Clinic"
-        },
-        {
           "endpoint_id": "soap.wellmont.org_FHIRPRD_api_FHIR_R4",
           "address": "https://soap.wellmont.org/FHIRPRD/api/FHIR/R4/",
           "managing_organization_name": "Ballad Health",
@@ -594,6 +575,21 @@
           "city": "Kingsport",
           "identity_sources": [
             "npd"
+          ]
+        },
+        {
+          "endpoint_id": "api.baptist-health.org_Interconnect-FHIR_api_FHIR_R4",
+          "address": "https://api.baptist-health.org/Interconnect-FHIR/api/FHIR/R4/",
+          "managing_organization_name": "Baptist Health (Arkansas)",
+          "npi": "1124095070",
+          "ccn": "049802",
+          "state": "AR",
+          "city": "Little Rock",
+          "taxonomy": "3336H0001X",
+          "identity_sources": [
+            "npd",
+            "pos",
+            "nppes"
           ]
         },
         {
@@ -703,17 +699,6 @@
           ]
         },
         {
-          "endpoint_id": "moc.beaumont.org_FHIR_api_FHIR_R4",
-          "address": "https://moc.beaumont.org/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Beaumont Health",
-          "ccn": "239806",
-          "state": "MI",
-          "city": "ROYAL OAK",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
           "endpoint_id": "epicproxy.et1334.epichosted.com_FHIRProxy_api_FHIR_R4",
           "address": "https://epicproxy.et1334.epichosted.com/FHIRProxy/api/FHIR/R4/",
           "managing_organization_name": "Benefis Health System",
@@ -770,6 +755,11 @@
             "npd",
             "pos_via_nppes"
           ]
+        },
+        {
+          "endpoint_id": "chperx.health-partners.org_Proxy-FHIR_api_FHIR_R4",
+          "address": "https://chperx.health-partners.org/Proxy-FHIR/api/FHIR/R4/",
+          "managing_organization_name": "Bon Secours Mercy Health"
         },
         {
           "endpoint_id": "epicproxy.et1351.epichosted.com_APIProxyPRD_HOME_api_FHIR_R4",
@@ -1230,6 +1220,11 @@
           "endpoint_id": "proxy.christushealth.org_FHIRPRD_api_FHIR_R4",
           "address": "https://proxy.christushealth.org/FHIRPRD/api/FHIR/R4/",
           "managing_organization_name": "CHRISTUS Health"
+        },
+        {
+          "endpoint_id": "epicarr.healthcare.cigna.com_FHIR-PRD_api_FHIR_R4",
+          "address": "https://epicarr.healthcare.cigna.com/FHIR-PRD/api/FHIR/R4/",
+          "managing_organization_name": "Cigna Medical Group"
         },
         {
           "endpoint_id": "boomer.cchmc.org_fhir_api_fhir_R4",
@@ -1719,11 +1714,6 @@
           ]
         },
         {
-          "endpoint_id": "epicarr.healthcare.cigna.com_FHIR-PRD_api_FHIR_R4",
-          "address": "https://epicarr.healthcare.cigna.com/FHIR-PRD/api/FHIR/R4/",
-          "managing_organization_name": "Evernorth"
-        },
-        {
           "endpoint_id": "epicproxy.et1126.epichosted.com_FHIRProxy_api_FHIR_R4",
           "address": "https://epicproxy.et1126.epichosted.com/FHIRProxy/api/FHIR/R4/",
           "managing_organization_name": "Exact Sciences"
@@ -2106,20 +2096,6 @@
           ]
         },
         {
-          "endpoint_id": "epicproxy.et1197.epichosted.com_FHIRProxy_api_FHIR_R4",
-          "address": "https://epicproxy.et1197.epichosted.com/FHIRProxy/api/FHIR/R4/",
-          "managing_organization_name": "Hoag Memorial Hospital Presbyterian",
-          "npi": "1518951300",
-          "ccn": "050224",
-          "state": "CA",
-          "city": "NEWPORT BEACH",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "epicproxy.et0927.epichosted.com_FHIRProxy_HSS_api_FHIR_R4",
           "address": "https://epicproxy.et0927.epichosted.com/FHIRProxy/HSS/api/FHIR/R4",
           "managing_organization_name": "HOSPITAL FOR SPECIAL SURGERY",
@@ -2382,20 +2358,6 @@
           ]
         },
         {
-          "endpoint_id": "hygieia.bronsonhg.org_FHIRProxy_api_FHIR_R4",
-          "address": "https://hygieia.bronsonhg.org/FHIRProxy/api/FHIR/R4/",
-          "managing_organization_name": "Kalamazoo College Student Health Center",
-          "npi": "1376524090",
-          "state": "MI",
-          "city": "BATTLE CREEK",
-          "taxonomy": "207R00000X",
-          "parent_org_name": "BRONSON BATTLE CREEK HOSPITAL",
-          "parent_org_npi": "1083644579",
-          "identity_sources": [
-            "npd"
-          ]
-        },
-        {
           "endpoint_id": "ssrx.ksnet.com_FhirProxy_api_FHIR_R4",
           "address": "https://ssrx.ksnet.com/FhirProxy/api/FHIR/R4/",
           "managing_organization_name": "Kelsey-Seybold Clinic"
@@ -2455,11 +2417,6 @@
             "pos",
             "nppes"
           ]
-        },
-        {
-          "endpoint_id": "epicproxy.bswhealth.org_FHIR-PRD_CONNECT_api_FHIR_R4",
-          "address": "https://epicproxy.bswhealth.org/FHIR-PRD/CONNECT/api/FHIR/R4/",
-          "managing_organization_name": "Lacy C Kessler, MD, PA"
         },
         {
           "endpoint_id": "epicapp.mylrh.org_OAuth2_api_FHIR_R4",
@@ -2613,14 +2570,14 @@
           "managing_organization_name": "Main Line Health"
         },
         {
-          "endpoint_id": "emrproxy.mcfarlandclinic.com_FHIRProxy_api_FHIR_R4",
-          "address": "https://emrproxy.mcfarlandclinic.com/FHIRProxy/api/FHIR/R4/",
-          "managing_organization_name": "Mary Greeley Medical Center (Iowa)",
-          "npi": "1174602908",
-          "ccn": "160030",
-          "state": "IA",
-          "city": "AMES",
-          "taxonomy": "261QM1300X",
+          "endpoint_id": "fhir.mainehealth.org_FHIRPRD_api_FHIR_R4",
+          "address": "https://fhir.mainehealth.org/FHIRPRD/api/FHIR/R4/",
+          "managing_organization_name": "MaineHealth",
+          "npi": "1003113127",
+          "ccn": "200009",
+          "state": "ME",
+          "city": "Portland",
+          "taxonomy": "314000000X",
           "identity_sources": [
             "npd",
             "pos"
@@ -2659,6 +2616,20 @@
           "endpoint_id": "ws-interconnect-fhir.partners.org_Interconnect-FHIR-MU-PRD_api_FHIR_R4",
           "address": "https://ws-interconnect-fhir.partners.org/Interconnect-FHIR-MU-PRD/api/FHIR/R4/",
           "managing_organization_name": "Mass General Brigham"
+        },
+        {
+          "endpoint_id": "emrproxy.mcfarlandclinic.com_FHIRProxy_api_FHIR_R4",
+          "address": "https://emrproxy.mcfarlandclinic.com/FHIRProxy/api/FHIR/R4/",
+          "managing_organization_name": "McFarland Clinic (Iowa)",
+          "npi": "1174602908",
+          "ccn": "160030",
+          "state": "IA",
+          "city": "AMES",
+          "taxonomy": "261QM1300X",
+          "identity_sources": [
+            "npd",
+            "pos"
+          ]
         },
         {
           "endpoint_id": "epicproxy.et1267.epichosted.com_FHIRProxy_api_FHIR_R4",
@@ -2759,25 +2730,6 @@
           "endpoint_id": "epic-fhir.mercy.net_prdfhirstl_api_FHIR_R4",
           "address": "https://epic-fhir.mercy.net/prdfhirstl/api/FHIR/R4/",
           "managing_organization_name": "Mercy Health (Arkansas, Louisiana, Mississippi and Texas)"
-        },
-        {
-          "endpoint_id": "chperx.health-partners.org_Proxy-FHIR_api_FHIR_R4",
-          "address": "https://chperx.health-partners.org/Proxy-FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Mercy Health - OH, KY"
-        },
-        {
-          "endpoint_id": "epicproxy.et0876.epichosted.com_FHIRProxyPRD_api_FHIR_R4",
-          "address": "https://epicproxy.et0876.epichosted.com/FHIRProxyPRD/api/FHIR/R4",
-          "managing_organization_name": "MERCY HEALTH SERVICES",
-          "npi": "1154075067",
-          "ccn": "525414",
-          "state": "WI",
-          "city": "MILWAUKEE",
-          "taxonomy": "251B00000X",
-          "identity_sources": [
-            "npd",
-            "pos"
-          ]
         },
         {
           "endpoint_id": "epicproxy.mhsjvl.org_FHIRproxy_api_FHIR_R4",
@@ -2989,20 +2941,6 @@
           ]
         },
         {
-          "endpoint_id": "epicsoapproxyprd.mountsinai.org_FHIR-PRD_api_FHIR_R4",
-          "address": "https://epicsoapproxyprd.mountsinai.org/FHIR-PRD/api/FHIR/R4/",
-          "managing_organization_name": "Mount Sinai Health System",
-          "npi": "1457644882",
-          "ccn": "330024",
-          "state": "NY",
-          "city": "NEW YORK",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "epicfhir.msmc.com_proxysite-prd_api_FHIR_R4",
           "address": "https://epicfhir.msmc.com/proxysite-prd/api/FHIR/R4/",
           "managing_organization_name": "Mount Sinai Medical Center",
@@ -3083,6 +3021,20 @@
           "endpoint_id": "iconnect.nemours.org_fhir_api_FHIR_R4",
           "address": "https://iconnect.nemours.org/fhir/api/FHIR/R4/",
           "managing_organization_name": "Nemours"
+        },
+        {
+          "endpoint_id": "hygieia.bronsonhg.org_FHIRProxy_api_FHIR_R4",
+          "address": "https://hygieia.bronsonhg.org/FHIRProxy/api/FHIR/R4/",
+          "managing_organization_name": "Nephrology Center - Southwest Michigan",
+          "npi": "1376524090",
+          "state": "MI",
+          "city": "BATTLE CREEK",
+          "taxonomy": "207R00000X",
+          "parent_org_name": "BRONSON BATTLE CREEK HOSPITAL",
+          "parent_org_npi": "1083644579",
+          "identity_sources": [
+            "npd"
+          ]
         },
         {
           "endpoint_id": "epicproxy.et1031.epichosted.com_FHIRProxy_NLC_api_FHIR_R4",
@@ -3247,6 +3199,11 @@
             "pos",
             "nppes"
           ]
+        },
+        {
+          "endpoint_id": "epicproxy.bswhealth.org_FHIR-PRD_CONNECT_api_FHIR_R4",
+          "address": "https://epicproxy.bswhealth.org/FHIR-PRD/CONNECT/api/FHIR/R4/",
+          "managing_organization_name": "OB/GYN Associates of Waco - Dr. Rister, Dr. Koeritz"
         },
         {
           "endpoint_id": "webprd.ochin.org_prd-fhir_api_FHIR_R4",
@@ -4482,6 +4439,20 @@
           ]
         },
         {
+          "endpoint_id": "fhir.mdanderson.org_FHIR_api_FHIR_R4",
+          "address": "https://fhir.mdanderson.org/FHIR/api/FHIR/R4/",
+          "managing_organization_name": "The University of Texas MD Anderson Cancer Center",
+          "npi": "1619060209",
+          "ccn": "450076",
+          "state": "TX",
+          "city": "HOUSTON",
+          "taxonomy": "284300000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "epicproxy.uvmhealth.org_FHIR-ARR_api_FHIR_R4",
           "address": "https://epicproxy.uvmhealth.org/FHIR-ARR/api/FHIR/R4/",
           "managing_organization_name": "The University of Vermont Health Network",
@@ -4692,7 +4663,7 @@
         {
           "endpoint_id": "unified-api.ucsf.edu_clinical_apex_api_FHIR_R4",
           "address": "https://unified-api.ucsf.edu/clinical/apex/api/FHIR/R4/",
-          "managing_organization_name": "UCSF Health",
+          "managing_organization_name": "UCSF Benioff Children's Hospital",
           "npi": "1164977237",
           "ccn": "050454",
           "state": "CA",
@@ -4826,6 +4797,21 @@
           ]
         },
         {
+          "endpoint_id": "epicproxy.et0909.epichosted.com_APIProxyPRD_api_FHIR_R4",
+          "address": "https://epicproxy.et0909.epichosted.com/APIProxyPRD/api/FHIR/R4/",
+          "managing_organization_name": "UNIV OF TEXAS MD ANDERSON CANCER CENTER",
+          "npi": "1457671042",
+          "state": "TX",
+          "city": "Houston",
+          "taxonomy": "3336C0002X",
+          "parent_org_name": "UNIVERSITY OF TEXAS M D ANDERSON",
+          "parent_org_npi": "1508965435",
+          "identity_sources": [
+            "npd",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "epicproxy.et0434.epichosted.com_APIProxyPRD_UHNJ_api_FHIR_R4",
           "address": "https://epicproxy.et0434.epichosted.com/APIProxyPRD/UHNJ/api/FHIR/R4",
           "managing_organization_name": "UNIVERSITY HOSPITAL",
@@ -4862,6 +4848,20 @@
           "identity_sources": [
             "npd",
             "pos"
+          ]
+        },
+        {
+          "endpoint_id": "ucsoap.uams.edu_FHIRProxy_api_FHIR_R4",
+          "address": "https://ucsoap.uams.edu/FHIRProxy/api/FHIR/R4/",
+          "managing_organization_name": "University of Arkansas for Medical Sciences",
+          "npi": "1831193531",
+          "ccn": "049803",
+          "state": "AR",
+          "city": "LITTLE ROCK",
+          "taxonomy": "261QC1500X",
+          "identity_sources": [
+            "pos",
+            "nppes"
           ]
         },
         {
@@ -5287,16 +5287,16 @@
         }
       ],
       "state_distribution": {
-        "CA": 33,
-        "TX": 22,
-        "OH": 20,
-        "NY": 17,
+        "CA": 32,
+        "TX": 24,
+        "OH": 19,
+        "NY": 16,
         "IL": 15,
         "OK": 14,
         "WA": 13,
         "MA": 12,
         "IN": 12,
-        "MI": 11
+        "PA": 10
       },
       "recognizable_members": [
         {
@@ -5344,7 +5344,7 @@
     {
       "cluster_id": "epic-cluster-B",
       "modal": false,
-      "endpoint_count": 77,
+      "endpoint_count": 83,
       "shape_hash": "sha256:a61449312082e8af",
       "resources_advertised": [
         "Account",
@@ -5545,6 +5545,20 @@
           "taxonomy": "261QP2000X",
           "identity_sources": [
             "npd",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "haiku-canto-prod.chmca.org_ARR-FHIR-PRD_api_FHIR_R4",
+          "address": "https://haiku-canto-prod.chmca.org/ARR-FHIR-PRD/api/FHIR/R4/",
+          "managing_organization_name": "Akron Children's Hospital",
+          "npi": "1942465752",
+          "ccn": "363303",
+          "state": "OH",
+          "city": "AKRON",
+          "taxonomy": "282NC2000X",
+          "identity_sources": [
+            "pos",
             "nppes"
           ]
         },
@@ -5893,6 +5907,20 @@
           ]
         },
         {
+          "endpoint_id": "epicproxy.et1197.epichosted.com_FHIRProxy_api_FHIR_R4",
+          "address": "https://epicproxy.et1197.epichosted.com/FHIRProxy/api/FHIR/R4/",
+          "managing_organization_name": "Hoag Memorial Hospital Presbyterian",
+          "npi": "1518951300",
+          "ccn": "050224",
+          "state": "CA",
+          "city": "NEWPORT BEACH",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "interconnect.honorhealth.com_Interconnect-FHIR-PRD_api_FHIR_R4",
           "address": "https://interconnect.honorhealth.com/Interconnect-FHIR-PRD/api/FHIR/R4/",
           "managing_organization_name": "HonorHealth",
@@ -5948,6 +5976,20 @@
           ]
         },
         {
+          "endpoint_id": "epicproxy.et0876.epichosted.com_FHIRProxyPRD_api_FHIR_R4",
+          "address": "https://epicproxy.et0876.epichosted.com/FHIRProxyPRD/api/FHIR/R4",
+          "managing_organization_name": "MERCY HEALTH SERVICES",
+          "npi": "1154075067",
+          "ccn": "525414",
+          "state": "WI",
+          "city": "MILWAUKEE",
+          "taxonomy": "251B00000X",
+          "identity_sources": [
+            "npd",
+            "pos"
+          ]
+        },
+        {
           "endpoint_id": "eproxy.mercycare.org_oauth2_api_FHIR_R4",
           "address": "https://eproxy.mercycare.org/oauth2/api/FHIR/R4/",
           "managing_organization_name": "Mercy Medical Center",
@@ -5961,6 +6003,20 @@
           "identity_sources": [
             "npd",
             "pos"
+          ]
+        },
+        {
+          "endpoint_id": "epicsoapproxyprd.mountsinai.org_FHIR-PRD_api_FHIR_R4",
+          "address": "https://epicsoapproxyprd.mountsinai.org/FHIR-PRD/api/FHIR/R4/",
+          "managing_organization_name": "Mount Sinai Health System",
+          "npi": "1457644882",
+          "ccn": "330024",
+          "state": "NY",
+          "city": "NEW YORK",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
           ]
         },
         {
@@ -6226,6 +6282,18 @@
           ]
         },
         {
+          "endpoint_id": "epicfhir.unitypoint.org_ProdFHIR_api_FHIR_R4",
+          "address": "https://epicfhir.unitypoint.org/ProdFHIR/api/FHIR/R4/",
+          "managing_organization_name": "UnityPoint Health",
+          "npi": "1225406481",
+          "state": "IA",
+          "city": "Sac City",
+          "taxonomy": "261Q00000X",
+          "identity_sources": [
+            "npd"
+          ]
+        },
+        {
           "endpoint_id": "myepicapps.uihealthcare.org_FHIRProxy_api_FHIR_R4",
           "address": "https://myepicapps.uihealthcare.org/FHIRProxy/api/FHIR/R4/",
           "managing_organization_name": "University of Iowa Health Care",
@@ -6237,6 +6305,21 @@
           "identity_sources": [
             "pos",
             "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "epic-arr.utmb.edu_fhir-prd_api_FHIR_R4",
+          "address": "https://epic-arr.utmb.edu/fhir-prd/api/FHIR/R4/",
+          "managing_organization_name": "University of Texas Medical Branch",
+          "npi": "1033310388",
+          "ccn": "450018",
+          "state": "TX",
+          "city": "Galveston",
+          "parent_org_name": "UNIVERSITY OF TEXAS MEDICAL BRANCH AT GALVESTON",
+          "parent_org_npi": "1548226988",
+          "identity_sources": [
+            "npd",
+            "pos"
           ]
         },
         {
@@ -6310,15 +6393,15 @@
       ],
       "state_distribution": {
         "FL": 6,
-        "CA": 5,
+        "CA": 6,
         "OR": 5,
+        "NY": 5,
+        "WI": 4,
         "NC": 4,
-        "NY": 4,
-        "WI": 3,
         "AZ": 3,
-        "PA": 2,
-        "TX": 2,
-        "IA": 2
+        "TX": 3,
+        "IA": 3,
+        "OH": 2
       },
       "recognizable_members": [
         {
@@ -6334,12 +6417,20 @@
           "endpoint_count": 1
         },
         {
+          "name": "UNIVERSITY OF TEXAS MEDICAL BRANCH AT GALVESTON",
+          "endpoint_count": 1
+        },
+        {
           "name": "FROEDTERT SOUTH INC",
           "endpoint_count": 1
         },
         {
           "name": "FHIR URL",
           "endpoint_count": 4
+        },
+        {
+          "name": "Akron Children's Hospital",
+          "endpoint_count": 1
         },
         {
           "name": "Arrowhead Regional Medical Center",
@@ -6352,345 +6443,11 @@
         {
           "name": "Grady Health System",
           "endpoint_count": 1
-        },
-        {
-          "name": "Memorial Healthcare System",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Mercy Medical Center",
-          "endpoint_count": 1
         }
       ]
     },
     {
       "cluster_id": "epic-cluster-C",
-      "modal": false,
-      "endpoint_count": 13,
-      "shape_hash": "sha256:26d8252510918342",
-      "resources_advertised": [
-        "Account",
-        "AdverseEvent",
-        "AllergyIntolerance",
-        "Appointment",
-        "Binary",
-        "BodyStructure",
-        "CarePlan",
-        "CareTeam",
-        "Claim",
-        "Communication",
-        "ConceptMap",
-        "Condition",
-        "Consent",
-        "Contract",
-        "Coverage",
-        "Device",
-        "DeviceRequest",
-        "DeviceUseStatement",
-        "DiagnosticReport",
-        "DocumentReference",
-        "Encounter",
-        "Endpoint",
-        "EpisodeOfCare",
-        "ExplanationOfBenefit",
-        "FamilyMemberHistory",
-        "Flag",
-        "Goal",
-        "Group",
-        "ImagingStudy",
-        "Immunization",
-        "ImmunizationRecommendation",
-        "List",
-        "Location",
-        "Measure",
-        "MeasureReport",
-        "Media",
-        "Medication",
-        "MedicationAdministration",
-        "MedicationDispense",
-        "MedicationRequest",
-        "NutritionOrder",
-        "Observation",
-        "Organization",
-        "Patient",
-        "Practitioner",
-        "PractitionerRole",
-        "Procedure",
-        "Provenance",
-        "Questionnaire",
-        "QuestionnaireResponse",
-        "RelatedPerson",
-        "RequestGroup",
-        "ResearchStudy",
-        "ResearchSubject",
-        "ServiceRequest",
-        "Specimen",
-        "Substance",
-        "Task",
-        "ValueSet"
-      ],
-      "supported_profiles_total": 47,
-      "supported_profiles": [
-        "head-occipital-frontal-circumference-percentile",
-        "pediatric-bmi-for-age",
-        "pediatric-weight-for-height",
-        "us-core-allergyintolerance",
-        "us-core-blood-pressure",
-        "us-core-bmi",
-        "us-core-body-height",
-        "us-core-body-temperature",
-        "us-core-body-weight",
-        "us-core-careplan",
-        "us-core-careteam",
-        "us-core-condition-encounter-diagnosis",
-        "us-core-condition-problems-health-concerns",
-        "us-core-coverage",
-        "us-core-diagnosticreport-lab",
-        "us-core-diagnosticreport-note",
-        "us-core-documentreference",
-        "us-core-encounter",
-        "us-core-goal",
-        "us-core-head-circumference",
-        "us-core-heart-rate",
-        "us-core-immunization",
-        "us-core-implantable-device",
-        "us-core-medicationdispense",
-        "us-core-medicationrequest",
-        "us-core-medication",
-        "us-core-observation-clinical-result",
-        "us-core-observation-lab",
-        "us-core-observation-occupation",
-        "us-core-observation-pregnancyintent",
-        "us-core-observation-pregnancystatus",
-        "us-core-observation-screening-assessment",
-        "us-core-observation-sexual-orientation",
-        "us-core-organization",
-        "us-core-patient",
-        "us-core-practitionerrole",
-        "us-core-practitioner",
-        "us-core-procedure",
-        "us-core-provenance",
-        "us-core-pulse-oximetry",
-        "us-core-relatedperson",
-        "us-core-respiratory-rate",
-        "us-core-servicerequest",
-        "us-core-simple-observation",
-        "us-core-smokingstatus",
-        "us-core-specimen",
-        "us-core-vital-signs"
-      ],
-      "example_endpoint_id": "epic-arr.utmb.edu_fhir-prd_api_FHIR_R4",
-      "example_endpoint_address": "https://epic-arr.utmb.edu/fhir-prd/api/FHIR/R4/",
-      "endpoints": [
-        {
-          "endpoint_id": "erx.aspirus.org_FHIR_api_FHIR_R4",
-          "address": "https://erx.aspirus.org/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Aspirus"
-        },
-        {
-          "endpoint_id": "epicproxy.et1164.epichosted.com_fhirproxy_CUC_api_FHIR_R4",
-          "address": "https://epicproxy.et1164.epichosted.com/fhirproxy/CUC/api/FHIR/R4/",
-          "managing_organization_name": "COMMUNICARE HEALTH CENTERS",
-          "npi": "1114059474",
-          "state": "CA",
-          "city": "KNIGHT LANDING",
-          "taxonomy": "251S00000X",
-          "identity_sources": [
-            "npd"
-          ]
-        },
-        {
-          "endpoint_id": "epicproxy.et1164.epichosted.com_FHIRproxy_api_FHIR_R4",
-          "address": "https://epicproxy.et1164.epichosted.com/FHIRproxy/api/FHIR/R4/",
-          "managing_organization_name": "CommUnityCare Health Centers"
-        },
-        {
-          "endpoint_id": "epicarr.aahs.org_FHIR_api_FHIR_R4",
-          "address": "https://epicarr.aahs.org/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Luminis Health",
-          "npi": "1013786433",
-          "state": "MD",
-          "city": "Annapolis",
-          "taxonomy": "2085R0202X",
-          "identity_sources": [
-            "npd"
-          ]
-        },
-        {
-          "endpoint_id": "fhir.mainehealth.org_FHIRPRD_api_FHIR_R4",
-          "address": "https://fhir.mainehealth.org/FHIRPRD/api/FHIR/R4/",
-          "managing_organization_name": "MaineHealth",
-          "npi": "1003113127",
-          "ccn": "200009",
-          "state": "ME",
-          "city": "Portland",
-          "taxonomy": "314000000X",
-          "identity_sources": [
-            "npd",
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "wavesurescripts.sansumclinic.org_FHIR_api_FHIR_R4",
-          "address": "https://wavesurescripts.sansumclinic.org/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "Sansum Clinic"
-        },
-        {
-          "endpoint_id": "fhir.mdanderson.org_FHIR_api_FHIR_R4",
-          "address": "https://fhir.mdanderson.org/FHIR/api/FHIR/R4/",
-          "managing_organization_name": "The University of Texas MD Anderson Cancer Center",
-          "npi": "1619060209",
-          "ccn": "450076",
-          "state": "TX",
-          "city": "HOUSTON",
-          "taxonomy": "284300000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "intconfg-p.well-net.org_PRD-OAUTH2_api_FHIR_R4",
-          "address": "https://intconfg-p.well-net.org/PRD-OAUTH2/api/FHIR/R4/",
-          "managing_organization_name": "Tufts Medicine",
-          "npi": "1225825458",
-          "ccn": "220116",
-          "state": "NH",
-          "city": "NORTH HAMPTON",
-          "taxonomy": "251E00000X",
-          "parent_org_name": "TUFTS MEDICINE CARE AT HOME INC",
-          "parent_org_npi": "1356338529",
-          "identity_sources": [
-            "npd",
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "epicproxy.et1130.epichosted.com_FHIRProxy_api_FHIR_R4",
-          "address": "https://epicproxy.et1130.epichosted.com/FHIRProxy/api/FHIR/R4/",
-          "managing_organization_name": "UHS San Antonio",
-          "npi": "1568168482",
-          "ccn": "454011",
-          "state": "TX",
-          "city": "SAN ANTONIO",
-          "taxonomy": "207PE0004X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "epicfhir.unitypoint.org_ProdFHIR_api_FHIR_R4",
-          "address": "https://epicfhir.unitypoint.org/ProdFHIR/api/FHIR/R4/",
-          "managing_organization_name": "UnityPoint Health",
-          "npi": "1225406481",
-          "state": "IA",
-          "city": "Sac City",
-          "taxonomy": "261Q00000X",
-          "identity_sources": [
-            "npd"
-          ]
-        },
-        {
-          "endpoint_id": "epicproxy.et0909.epichosted.com_APIProxyPRD_api_FHIR_R4",
-          "address": "https://epicproxy.et0909.epichosted.com/APIProxyPRD/api/FHIR/R4/",
-          "managing_organization_name": "UNIV OF TEXAS MD ANDERSON CANCER CENTER",
-          "npi": "1457671042",
-          "state": "TX",
-          "city": "Houston",
-          "taxonomy": "3336C0002X",
-          "parent_org_name": "UNIVERSITY OF TEXAS M D ANDERSON",
-          "parent_org_npi": "1508965435",
-          "identity_sources": [
-            "npd",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "epic-arr.utmb.edu_fhir-prd_api_FHIR_R4",
-          "address": "https://epic-arr.utmb.edu/fhir-prd/api/FHIR/R4/",
-          "managing_organization_name": "University of Texas Medical Branch",
-          "npi": "1033310388",
-          "ccn": "450018",
-          "state": "TX",
-          "city": "Galveston",
-          "parent_org_name": "UNIVERSITY OF TEXAS MEDICAL BRANCH AT GALVESTON",
-          "parent_org_npi": "1548226988",
-          "identity_sources": [
-            "npd",
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "epicproxy.et1243.epichosted.com_OAuth2-PRD_api_FHIR_R4",
-          "address": "https://epicproxy.et1243.epichosted.com/OAuth2-PRD/api/FHIR/R4/",
-          "managing_organization_name": "West Tennessee Healthcare",
-          "npi": "1720635188",
-          "state": "TN",
-          "city": "BOLIVAR",
-          "taxonomy": "282N00000X",
-          "parent_org_name": "JACKSON-MADISON COUNTY GENERAL HOSPITAL",
-          "parent_org_npi": "1720160708",
-          "identity_sources": [
-            "npd"
-          ]
-        }
-      ],
-      "state_distribution": {
-        "TX": 4,
-        "CA": 1,
-        "MD": 1,
-        "ME": 1,
-        "NH": 1,
-        "IA": 1,
-        "TN": 1
-      },
-      "recognizable_members": [
-        {
-          "name": "JACKSON-MADISON COUNTY GENERAL HOSPITAL",
-          "endpoint_count": 1
-        },
-        {
-          "name": "UNIVERSITY OF TEXAS M D ANDERSON",
-          "endpoint_count": 1
-        },
-        {
-          "name": "UNIVERSITY OF TEXAS MEDICAL BRANCH AT GALVESTON",
-          "endpoint_count": 1
-        },
-        {
-          "name": "TUFTS MEDICINE CARE AT HOME INC",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Sansum Clinic",
-          "endpoint_count": 1
-        },
-        {
-          "name": "The University of Texas MD Anderson Cancer Center",
-          "endpoint_count": 1
-        },
-        {
-          "name": "University of Texas Medical Branch",
-          "endpoint_count": 1
-        },
-        {
-          "name": "West Tennessee Healthcare",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Aspirus",
-          "endpoint_count": 1
-        },
-        {
-          "name": "CommUnityCare Health Centers",
-          "endpoint_count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id": "epic-cluster-D",
       "modal": false,
       "endpoint_count": 10,
       "shape_hash": "sha256:ff28bdd6ad43772b",
@@ -6970,6 +6727,251 @@
       ]
     },
     {
+      "cluster_id": "epic-cluster-D",
+      "modal": false,
+      "endpoint_count": 7,
+      "shape_hash": "sha256:26d8252510918342",
+      "resources_advertised": [
+        "Account",
+        "AdverseEvent",
+        "AllergyIntolerance",
+        "Appointment",
+        "Binary",
+        "BodyStructure",
+        "CarePlan",
+        "CareTeam",
+        "Claim",
+        "Communication",
+        "ConceptMap",
+        "Condition",
+        "Consent",
+        "Contract",
+        "Coverage",
+        "Device",
+        "DeviceRequest",
+        "DeviceUseStatement",
+        "DiagnosticReport",
+        "DocumentReference",
+        "Encounter",
+        "Endpoint",
+        "EpisodeOfCare",
+        "ExplanationOfBenefit",
+        "FamilyMemberHistory",
+        "Flag",
+        "Goal",
+        "Group",
+        "ImagingStudy",
+        "Immunization",
+        "ImmunizationRecommendation",
+        "List",
+        "Location",
+        "Measure",
+        "MeasureReport",
+        "Media",
+        "Medication",
+        "MedicationAdministration",
+        "MedicationDispense",
+        "MedicationRequest",
+        "NutritionOrder",
+        "Observation",
+        "Organization",
+        "Patient",
+        "Practitioner",
+        "PractitionerRole",
+        "Procedure",
+        "Provenance",
+        "Questionnaire",
+        "QuestionnaireResponse",
+        "RelatedPerson",
+        "RequestGroup",
+        "ResearchStudy",
+        "ResearchSubject",
+        "ServiceRequest",
+        "Specimen",
+        "Substance",
+        "Task",
+        "ValueSet"
+      ],
+      "supported_profiles_total": 47,
+      "supported_profiles": [
+        "head-occipital-frontal-circumference-percentile",
+        "pediatric-bmi-for-age",
+        "pediatric-weight-for-height",
+        "us-core-allergyintolerance",
+        "us-core-blood-pressure",
+        "us-core-bmi",
+        "us-core-body-height",
+        "us-core-body-temperature",
+        "us-core-body-weight",
+        "us-core-careplan",
+        "us-core-careteam",
+        "us-core-condition-encounter-diagnosis",
+        "us-core-condition-problems-health-concerns",
+        "us-core-coverage",
+        "us-core-diagnosticreport-lab",
+        "us-core-diagnosticreport-note",
+        "us-core-documentreference",
+        "us-core-encounter",
+        "us-core-goal",
+        "us-core-head-circumference",
+        "us-core-heart-rate",
+        "us-core-immunization",
+        "us-core-implantable-device",
+        "us-core-medicationdispense",
+        "us-core-medicationrequest",
+        "us-core-medication",
+        "us-core-observation-clinical-result",
+        "us-core-observation-lab",
+        "us-core-observation-occupation",
+        "us-core-observation-pregnancyintent",
+        "us-core-observation-pregnancystatus",
+        "us-core-observation-screening-assessment",
+        "us-core-observation-sexual-orientation",
+        "us-core-organization",
+        "us-core-patient",
+        "us-core-practitionerrole",
+        "us-core-practitioner",
+        "us-core-procedure",
+        "us-core-provenance",
+        "us-core-pulse-oximetry",
+        "us-core-relatedperson",
+        "us-core-respiratory-rate",
+        "us-core-servicerequest",
+        "us-core-simple-observation",
+        "us-core-smokingstatus",
+        "us-core-specimen",
+        "us-core-vital-signs"
+      ],
+      "example_endpoint_id": "epicarr.aahs.org_FHIR_api_FHIR_R4",
+      "example_endpoint_address": "https://epicarr.aahs.org/FHIR/api/FHIR/R4/",
+      "endpoints": [
+        {
+          "endpoint_id": "epicproxy.et1164.epichosted.com_fhirproxy_CUC_api_FHIR_R4",
+          "address": "https://epicproxy.et1164.epichosted.com/fhirproxy/CUC/api/FHIR/R4/",
+          "managing_organization_name": "COMMUNICARE HEALTH CENTERS",
+          "npi": "1114059474",
+          "state": "CA",
+          "city": "KNIGHT LANDING",
+          "taxonomy": "251S00000X",
+          "identity_sources": [
+            "npd"
+          ]
+        },
+        {
+          "endpoint_id": "epicproxy.et1164.epichosted.com_FHIRproxy_api_FHIR_R4",
+          "address": "https://epicproxy.et1164.epichosted.com/FHIRproxy/api/FHIR/R4/",
+          "managing_organization_name": "CommUnityCare Health Centers"
+        },
+        {
+          "endpoint_id": "epicarr.aahs.org_FHIR_api_FHIR_R4",
+          "address": "https://epicarr.aahs.org/FHIR/api/FHIR/R4/",
+          "managing_organization_name": "Luminis Health",
+          "npi": "1013786433",
+          "state": "MD",
+          "city": "Annapolis",
+          "taxonomy": "2085R0202X",
+          "identity_sources": [
+            "npd"
+          ]
+        },
+        {
+          "endpoint_id": "wavesurescripts.sansumclinic.org_FHIR_api_FHIR_R4",
+          "address": "https://wavesurescripts.sansumclinic.org/FHIR/api/FHIR/R4/",
+          "managing_organization_name": "Sansum Clinic"
+        },
+        {
+          "endpoint_id": "intconfg-p.well-net.org_PRD-OAUTH2_api_FHIR_R4",
+          "address": "https://intconfg-p.well-net.org/PRD-OAUTH2/api/FHIR/R4/",
+          "managing_organization_name": "Tufts Medicine",
+          "npi": "1225825458",
+          "ccn": "220116",
+          "state": "NH",
+          "city": "NORTH HAMPTON",
+          "taxonomy": "251E00000X",
+          "parent_org_name": "TUFTS MEDICINE CARE AT HOME INC",
+          "parent_org_npi": "1356338529",
+          "identity_sources": [
+            "npd",
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "epicproxy.et1130.epichosted.com_FHIRProxy_api_FHIR_R4",
+          "address": "https://epicproxy.et1130.epichosted.com/FHIRProxy/api/FHIR/R4/",
+          "managing_organization_name": "UHS San Antonio",
+          "npi": "1568168482",
+          "ccn": "454011",
+          "state": "TX",
+          "city": "SAN ANTONIO",
+          "taxonomy": "207PE0004X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "epicproxy.et1243.epichosted.com_OAuth2-PRD_api_FHIR_R4",
+          "address": "https://epicproxy.et1243.epichosted.com/OAuth2-PRD/api/FHIR/R4/",
+          "managing_organization_name": "West Tennessee Healthcare",
+          "npi": "1720635188",
+          "state": "TN",
+          "city": "BOLIVAR",
+          "taxonomy": "282N00000X",
+          "parent_org_name": "JACKSON-MADISON COUNTY GENERAL HOSPITAL",
+          "parent_org_npi": "1720160708",
+          "identity_sources": [
+            "npd"
+          ]
+        }
+      ],
+      "state_distribution": {
+        "CA": 1,
+        "MD": 1,
+        "NH": 1,
+        "TX": 1,
+        "TN": 1
+      },
+      "recognizable_members": [
+        {
+          "name": "JACKSON-MADISON COUNTY GENERAL HOSPITAL",
+          "endpoint_count": 1
+        },
+        {
+          "name": "TUFTS MEDICINE CARE AT HOME INC",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Sansum Clinic",
+          "endpoint_count": 1
+        },
+        {
+          "name": "West Tennessee Healthcare",
+          "endpoint_count": 1
+        },
+        {
+          "name": "CommUnityCare Health Centers",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Luminis Health",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Tufts Medicine",
+          "endpoint_count": 1
+        },
+        {
+          "name": "UHS San Antonio",
+          "endpoint_count": 1
+        },
+        {
+          "name": "COMMUNICARE HEALTH CENTERS",
+          "endpoint_count": 1
+        }
+      ]
+    },
+    {
       "cluster_id": "epic-cluster-E",
       "modal": false,
       "endpoint_count": 1,
@@ -7149,8 +7151,8 @@
   ],
   "smart_config_drift": {
     "grant_types_supported_distribution": {
-      "[\"authorization_code\", \"client_credentials\", \"refresh_token\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\", \"urn:ietf:params:oauth:grant-type:token-exchange\"]": 524,
-      "[\"authorization_code\", \"client_credentials\", \"refresh_token\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\"]": 25,
+      "[\"authorization_code\", \"client_credentials\", \"refresh_token\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\", \"urn:ietf:params:oauth:grant-type:token-exchange\"]": 529,
+      "[\"authorization_code\", \"client_credentials\", \"refresh_token\", \"urn:ietf:params:oauth:grant-type:jwt-bearer\"]": 19,
       "[]": 2
     },
     "capabilities_modal_set": [
@@ -7173,32 +7175,32 @@
       "sso-openid-connect"
     ],
     "capabilities_distribution": {
-      "launch-ehr": 551,
-      "launch-standalone": 551,
-      "client-public": 551,
-      "client-confidential-symmetric": 551,
-      "context-banner": 551,
-      "context-style": 551,
-      "context-ehr-patient": 551,
-      "context-ehr-encounter": 551,
-      "context-standalone-patient": 551,
-      "permission-offline": 551,
-      "permission-patient": 551,
-      "permission-user": 551,
-      "sso-openid-connect": 551,
-      "client-confidential-asymmetric": 549,
-      "permission-v1": 549,
-      "permission-v2": 549,
-      "authorize-post": 549
+      "launch-ehr": 550,
+      "launch-standalone": 550,
+      "client-public": 550,
+      "client-confidential-symmetric": 550,
+      "context-banner": 550,
+      "context-style": 550,
+      "context-ehr-patient": 550,
+      "context-ehr-encounter": 550,
+      "context-standalone-patient": 550,
+      "permission-offline": 550,
+      "permission-patient": 550,
+      "permission-user": 550,
+      "sso-openid-connect": 550,
+      "client-confidential-asymmetric": 548,
+      "permission-v1": 548,
+      "permission-v2": 548,
+      "authorize-post": 548
     },
     "scope_count_distribution": {
-      "1-99": 551
+      "1-99": 550
     },
     "token_endpoint_auth_methods_distribution": {
-      "[\"client_secret_basic\", \"client_secret_post\", \"private_key_jwt\"]": 551
+      "[\"client_secret_basic\", \"client_secret_post\", \"private_key_jwt\"]": 550
     },
     "code_challenge_methods_distribution": {
-      "[\"S256\"]": 549,
+      "[\"S256\"]": 548,
       "[]": 2
     }
   },
@@ -7206,352 +7208,352 @@
     {
       "profile_id": "us-core-allergyintolerance",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-blood-pressure",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-bmi",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-body-height",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-body-temperature",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-body-weight",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-careplan",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-careteam",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-condition-encounter-diagnosis",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-condition-problems-health-concerns",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-coverage",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-diagnosticreport-lab",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-diagnosticreport-note",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-documentreference",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-encounter",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-goal",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-head-circumference",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-heart-rate",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-immunization",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-implantable-device",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-medication",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-medicationdispense",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-medicationrequest",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-clinical-result",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-lab",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-occupation",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-pregnancyintent",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-pregnancystatus",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-screening-assessment",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-sexual-orientation",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-organization",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-patient",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-practitioner",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-practitionerrole",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-procedure",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-provenance",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-pulse-oximetry",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-relatedperson",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-respiratory-rate",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-servicerequest",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-simple-observation",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-smokingstatus",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-specimen",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-vital-signs",
       "in_us_core_baseline": true,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
@@ -7559,7 +7561,7 @@
       "profile_id": "us-core-location",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 549,
+      "customers_with_capstmt": 548,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -7567,31 +7569,31 @@
       "profile_id": "us-core-questionnaireresponse",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 549,
+      "customers_with_capstmt": 548,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
     {
       "profile_id": "head-occipital-frontal-circumference-percentile",
       "in_us_core_baseline": false,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "pediatric-bmi-for-age",
       "in_us_core_baseline": false,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "pediatric-weight-for-height",
       "in_us_core_baseline": false,
-      "customers_advertising": 547,
-      "customers_with_capstmt": 549,
+      "customers_advertising": 546,
+      "customers_with_capstmt": 548,
       "fraction": 0.9964,
       "absent_in_modal_cluster": false
     }
@@ -7608,6 +7610,13 @@
       "endpoint_id": "arr.thedacare.org_FHIR_TC_api_FHIR_R4",
       "address": "https://arr.thedacare.org/FHIR/TC/api/FHIR/R4/",
       "managing_organization_name": "ThedaCare",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epic-arr.utmb.edu_fhir-prd_api_FHIR_R4",
+      "address": "https://epic-arr.utmb.edu/fhir-prd/api/FHIR/R4/",
+      "managing_organization_name": "University of Texas Medical Branch",
       "cluster_id": "epic-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -7650,6 +7659,13 @@
       "endpoint_id": "epicfhir.phs.org_FHIR_api_FHIR_R4",
       "address": "https://epicFHIR.phs.org/FHIR/api/FHIR/R4/",
       "managing_organization_name": "Presbyterian Healthcare Services",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epicfhir.unitypoint.org_ProdFHIR_api_FHIR_R4",
+      "address": "https://epicfhir.unitypoint.org/ProdFHIR/api/FHIR/R4/",
+      "managing_organization_name": "UnityPoint Health",
       "cluster_id": "epic-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -7699,6 +7715,13 @@
       "endpoint_id": "epicproxy.et0842.epichosted.com_FHIRProxyPRD_api_FHIR_R4",
       "address": "https://epicproxy.et0842.epichosted.com/FHIRProxyPRD/api/FHIR/R4/",
       "managing_organization_name": "Johns Hopkins Medicine",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epicproxy.et0876.epichosted.com_FHIRProxyPRD_api_FHIR_R4",
+      "address": "https://epicproxy.et0876.epichosted.com/FHIRProxyPRD/api/FHIR/R4",
+      "managing_organization_name": "MERCY HEALTH SERVICES",
       "cluster_id": "epic-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -7776,6 +7799,13 @@
       "endpoint_id": "epicproxy.et1178.epichosted.com_FHIRProxy_api_FHIR_R4",
       "address": "https://epicproxy.et1178.epichosted.com/FHIRProxy/api/FHIR/R4/",
       "managing_organization_name": "The University of Texas Health Science Center at Houston",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epicproxy.et1197.epichosted.com_FHIRProxy_api_FHIR_R4",
+      "address": "https://epicproxy.et1197.epichosted.com/FHIRProxy/api/FHIR/R4/",
+      "managing_organization_name": "Hoag Memorial Hospital Presbyterian",
       "cluster_id": "epic-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -7990,6 +8020,13 @@
       "deviation_summary": "shape differs but profile sets match"
     },
     {
+      "endpoint_id": "epicsoapproxyprd.mountsinai.org_FHIR-PRD_api_FHIR_R4",
+      "address": "https://epicsoapproxyprd.mountsinai.org/FHIR-PRD/api/FHIR/R4/",
+      "managing_organization_name": "Mount Sinai Health System",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
       "endpoint_id": "eprdsoap000.saintfrancis.com_FHIRProxy_api_FHIR_R4",
       "address": "https://eprdsoap000.saintfrancis.com/FHIRProxy/api/FHIR/R4/",
       "managing_organization_name": "Saint Francis Health System",
@@ -8035,6 +8072,13 @@
       "endpoint_id": "geisapi.geisinger.edu_FHIR_PROD_api_FHIR_R4",
       "address": "https://geisapi.geisinger.edu/FHIR_PROD/api/FHIR/R4/",
       "managing_organization_name": "Geisinger",
+      "cluster_id": "epic-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "haiku-canto-prod.chmca.org_ARR-FHIR-PRD_api_FHIR_R4",
+      "address": "https://haiku-canto-prod.chmca.org/ARR-FHIR-PRD/api/FHIR/R4/",
+      "managing_organization_name": "Akron Children's Hospital",
       "cluster_id": "epic-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -8137,9 +8181,72 @@
       "deviation_summary": "shape differs but profile sets match"
     },
     {
-      "endpoint_id": "epic-arr.utmb.edu_fhir-prd_api_FHIR_R4",
-      "address": "https://epic-arr.utmb.edu/fhir-prd/api/FHIR/R4/",
-      "managing_organization_name": "University of Texas Medical Branch",
+      "endpoint_id": "arrprd.mhhcc.org_OAuth2_api_FHIR_R4",
+      "address": "https://arrprd.mhhcc.org/OAuth2/api/FHIR/R4/",
+      "managing_organization_name": "Memorial Hospital and Health Care Center",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epic-arr.pinnaclehealth.org_PRD-FHIR-ARR_api_FHIR_R4",
+      "address": "https://Epic-Arr.pinnaclehealth.org/PRD-FHIR-ARR/api/FHIR/R4/",
+      "managing_organization_name": "UPMC Central PA",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epic-arr.watsonclinicad.com_FHIRProxy_api_FHIR_R4",
+      "address": "https://epic-arr.watsonclinicad.com/FHIRProxy/api/FHIR/R4/",
+      "managing_organization_name": "Watson Clinic",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epic-fhir-prd.upmc.com_FHIR-PRD_api_FHIR_R4",
+      "address": "https://epic-fhir-prd.upmc.com/FHIR-PRD/api/FHIR/R4/",
+      "managing_organization_name": "University of Pittsburgh Medical Center (UPMC)",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "epic-p-mobile.centura.org_prd-fhir_api_FHIR_R4",
+      "address": "https://epic-p-mobile.centura.org/prd-fhir/api/FHIR/R4/",
+      "managing_organization_name": "Centura Health",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "phsfhir.primehealthcare.com_PHS-PRD-FHIR_api_FHIR_R4",
+      "address": "https://phsfhir.primehealthcare.com/PHS-PRD-FHIR/api/FHIR/R4/",
+      "managing_organization_name": "Prime Healthcare",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "rp.catholichealth.net_fhir_api_FHIR_R4",
+      "address": "https://rp.catholichealth.net/fhir/api/FHIR/R4/",
+      "managing_organization_name": "Virginia Mason Franciscan Health",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "rp.chihealth.com_fhir_FHIRSTA_api_FHIR_R4",
+      "address": "https://rp.chihealth.com/fhir/FHIRSTA/api/FHIR/R4",
+      "managing_organization_name": "CHI St. Alexius Health",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "rp.chihealth.com_fhir_api_FHIR_R4",
+      "address": "https://rp.chihealth.com/fhir/api/FHIR/R4/",
+      "managing_organization_name": "CHI Health",
+      "cluster_id": "epic-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "rpsouth.catholichealth.net_fhir_api_FHIR_R4",
+      "address": "https://rpsouth.catholichealth.net/fhir/api/FHIR/R4/",
+      "managing_organization_name": "CHI St. Luke's Health",
       "cluster_id": "epic-cluster-C",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -8147,153 +8254,48 @@
       "endpoint_id": "epicarr.aahs.org_FHIR_api_FHIR_R4",
       "address": "https://epicarr.aahs.org/FHIR/api/FHIR/R4/",
       "managing_organization_name": "Luminis Health",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epicfhir.unitypoint.org_ProdFHIR_api_FHIR_R4",
-      "address": "https://epicfhir.unitypoint.org/ProdFHIR/api/FHIR/R4/",
-      "managing_organization_name": "UnityPoint Health",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epicproxy.et0909.epichosted.com_APIProxyPRD_api_FHIR_R4",
-      "address": "https://epicproxy.et0909.epichosted.com/APIProxyPRD/api/FHIR/R4/",
-      "managing_organization_name": "UNIV OF TEXAS MD ANDERSON CANCER CENTER",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "epicproxy.et1130.epichosted.com_FHIRProxy_api_FHIR_R4",
       "address": "https://epicproxy.et1130.epichosted.com/FHIRProxy/api/FHIR/R4/",
       "managing_organization_name": "UHS San Antonio",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "epicproxy.et1164.epichosted.com_FHIRproxy_api_FHIR_R4",
       "address": "https://epicproxy.et1164.epichosted.com/FHIRproxy/api/FHIR/R4/",
       "managing_organization_name": "CommUnityCare Health Centers",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "epicproxy.et1164.epichosted.com_fhirproxy_CUC_api_FHIR_R4",
       "address": "https://epicproxy.et1164.epichosted.com/fhirproxy/CUC/api/FHIR/R4/",
       "managing_organization_name": "COMMUNICARE HEALTH CENTERS",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "epicproxy.et1243.epichosted.com_OAuth2-PRD_api_FHIR_R4",
       "address": "https://epicproxy.et1243.epichosted.com/OAuth2-PRD/api/FHIR/R4/",
       "managing_organization_name": "West Tennessee Healthcare",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "erx.aspirus.org_FHIR_api_FHIR_R4",
-      "address": "https://erx.aspirus.org/FHIR/api/FHIR/R4/",
-      "managing_organization_name": "Aspirus",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "fhir.mainehealth.org_FHIRPRD_api_FHIR_R4",
-      "address": "https://fhir.mainehealth.org/FHIRPRD/api/FHIR/R4/",
-      "managing_organization_name": "MaineHealth",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "fhir.mdanderson.org_FHIR_api_FHIR_R4",
-      "address": "https://fhir.mdanderson.org/FHIR/api/FHIR/R4/",
-      "managing_organization_name": "The University of Texas MD Anderson Cancer Center",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "intconfg-p.well-net.org_PRD-OAUTH2_api_FHIR_R4",
       "address": "https://intconfg-p.well-net.org/PRD-OAUTH2/api/FHIR/R4/",
       "managing_organization_name": "Tufts Medicine",
-      "cluster_id": "epic-cluster-C",
+      "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "wavesurescripts.sansumclinic.org_FHIR_api_FHIR_R4",
       "address": "https://wavesurescripts.sansumclinic.org/FHIR/api/FHIR/R4/",
       "managing_organization_name": "Sansum Clinic",
-      "cluster_id": "epic-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "arrprd.mhhcc.org_OAuth2_api_FHIR_R4",
-      "address": "https://arrprd.mhhcc.org/OAuth2/api/FHIR/R4/",
-      "managing_organization_name": "Memorial Hospital and Health Care Center",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epic-arr.pinnaclehealth.org_PRD-FHIR-ARR_api_FHIR_R4",
-      "address": "https://Epic-Arr.pinnaclehealth.org/PRD-FHIR-ARR/api/FHIR/R4/",
-      "managing_organization_name": "UPMC Central PA",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epic-arr.watsonclinicad.com_FHIRProxy_api_FHIR_R4",
-      "address": "https://epic-arr.watsonclinicad.com/FHIRProxy/api/FHIR/R4/",
-      "managing_organization_name": "Watson Clinic",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epic-fhir-prd.upmc.com_FHIR-PRD_api_FHIR_R4",
-      "address": "https://epic-fhir-prd.upmc.com/FHIR-PRD/api/FHIR/R4/",
-      "managing_organization_name": "University of Pittsburgh Medical Center (UPMC)",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "epic-p-mobile.centura.org_prd-fhir_api_FHIR_R4",
-      "address": "https://epic-p-mobile.centura.org/prd-fhir/api/FHIR/R4/",
-      "managing_organization_name": "Centura Health",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "phsfhir.primehealthcare.com_PHS-PRD-FHIR_api_FHIR_R4",
-      "address": "https://phsfhir.primehealthcare.com/PHS-PRD-FHIR/api/FHIR/R4/",
-      "managing_organization_name": "Prime Healthcare",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "rp.catholichealth.net_fhir_api_FHIR_R4",
-      "address": "https://rp.catholichealth.net/fhir/api/FHIR/R4/",
-      "managing_organization_name": "Virginia Mason Franciscan Health",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "rp.chihealth.com_fhir_FHIRSTA_api_FHIR_R4",
-      "address": "https://rp.chihealth.com/fhir/FHIRSTA/api/FHIR/R4",
-      "managing_organization_name": "CHI St. Alexius Health",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "rp.chihealth.com_fhir_api_FHIR_R4",
-      "address": "https://rp.chihealth.com/fhir/api/FHIR/R4/",
-      "managing_organization_name": "CHI Health",
-      "cluster_id": "epic-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "rpsouth.catholichealth.net_fhir_api_FHIR_R4",
-      "address": "https://rpsouth.catholichealth.net/fhir/api/FHIR/R4/",
-      "managing_organization_name": "CHI St. Luke's Health",
       "cluster_id": "epic-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -8313,9 +8315,9 @@
     }
   ],
   "verification": {
-    "source_url": "tests/golden/production-fleet/epic/2026-12-01",
-    "source_quote": "Aggregated from 549 CapabilityStatements harvested under tests/golden/production-fleet/epic/2026-12-01/",
+    "source_url": "tests/golden/production-fleet/epic/2026-12-08",
+    "source_quote": "Aggregated from 548 CapabilityStatements harvested under tests/golden/production-fleet/epic/2026-12-08/",
     "verified_via": "epic_production_fleet",
-    "verified_date": "2026-12-01"
+    "verified_date": "2026-12-08"
   }
 }
