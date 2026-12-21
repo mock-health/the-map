@@ -1,41 +1,43 @@
 {
   "ehr": "meditech",
-  "captured_date": "2026-12-08",
+  "captured_date": "2026-12-21",
   "brands_bundle_source_url": "tests/golden/cross-vendor/meditech-brands-luxera-augmented-2026-05-07.json",
   "brands_bundle_total_endpoints": 549,
   "harvest_summary": {
     "endpoints_attempted": 549,
-    "capstmt_fetched_ok": 331,
-    "capstmt_fetch_failed": 218,
-    "smart_config_fetched_ok": 334,
-    "smart_config_fetch_failed": 215,
+    "capstmt_fetched_ok": 332,
+    "capstmt_fetch_failed": 217,
+    "smart_config_fetched_ok": 329,
+    "smart_config_fetch_failed": 220,
     "failure_categories": {
-      "connection": 187,
-      "dns": 120,
-      "tls": 54,
-      "http_4xx_403": 35,
-      "http_5xx_503": 14,
-      "http_4xx_400": 9,
-      "http_4xx_404": 6,
-      "http_5xx_500": 3,
-      "http_5xx_502": 2,
-      "http_5xx_526": 2
+      "connection": 165,
+      "dns": 134,
+      "tls": 44,
+      "http_4xx_403": 36,
+      "http_5xx_503": 24,
+      "http_4xx_400": 12,
+      "http_4xx_404": 8,
+      "http_5xx_500": 4,
+      "http_5xx_502": 4,
+      "http_5xx_504": 2,
+      "http_5xx_526": 2,
+      "timeout": 2
     },
-    "wall_clock_seconds": 299.1,
+    "wall_clock_seconds": 261.6,
     "concurrency": 20
   },
   "software_distribution": {
-    "Interoperability Services: US Core FHIR R4 1.0.0": 308,
-    "Interoperability Services: US Core FHIR R4 1.0": 4
+    "Interoperability Services: US Core FHIR R4 1.0.0": 309,
+    "Interoperability Services: US Core FHIR R4 1.0": 5
   },
   "fhir_version_distribution": {
-    "4.0.1": 312
+    "4.0.1": 314
   },
   "capstmt_shape_clusters": [
     {
       "cluster_id": "meditech-cluster-A",
       "modal": true,
-      "endpoint_count": 216,
+      "endpoint_count": 227,
       "shape_hash": "sha256:4741eedbf08f2d3e",
       "resources_advertised": [
         "AllergyIntolerance",
@@ -180,6 +182,31 @@
           ]
         },
         {
+          "endpoint_id": "mtrestapi-live01.bartletthospital.org_v1_uscore_R4",
+          "address": "https://mtrestapi-live01.bartletthospital.org:443/v1/uscore/R4",
+          "managing_organization_name": "Bartlett Regional Hospital",
+          "npi": "1154331734",
+          "ccn": "020008",
+          "state": "AK",
+          "city": "JUNEAU",
+          "taxonomy": "261QM1300X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "bcchospitalapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://bcchospitalapi.meditech.cloud:443/v1/uscore/R4",
+          "managing_organization_name": "Bath Community Hospital",
+          "ccn": "491300",
+          "state": "VA",
+          "city": "HOT SPRINGS",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
           "endpoint_id": "mtrestapis-live01.beauregard.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.beauregard.org:443/v1/uscore/R4",
           "managing_organization_name": "Beauregard Health System",
@@ -255,20 +282,6 @@
           "state": "MO",
           "city": "COLUMBIA",
           "taxonomy": "320900000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.brhc.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.brhc.org:443/v1/uscore/R4",
-          "managing_organization_name": "Bothwell Regional Health Center",
-          "npi": "1457338758",
-          "ccn": "260009",
-          "state": "MO",
-          "city": "SEDALIA",
-          "taxonomy": "251G00000X",
           "identity_sources": [
             "pos",
             "nppes"
@@ -531,6 +544,20 @@
           ]
         },
         {
+          "endpoint_id": "mtrestapis-live01.colquittregional.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.colquittregional.com:443/v1/uscore/R4",
+          "managing_organization_name": "Colquitt Regional Medical Center",
+          "npi": "1013967009",
+          "ccn": "110105",
+          "state": "GA",
+          "city": "MOULTRIE",
+          "taxonomy": "3336C0003X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "cchdwaapi.meditech.cloud_v1_uscore_R4",
           "address": "https://cchdwaapi.meditech.cloud:443/v1/uscore/R4",
           "managing_organization_name": "Columbia County Health System",
@@ -554,17 +581,6 @@
           "identity_sources": [
             "pos",
             "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtmc-mtrestapis-live01.dignityhealth.org_v1_uscore_R4",
-          "address": "https://mtmc-mtrestapis-live01.dignityhealth.org:443/v1/uscore/R4",
-          "managing_organization_name": "CommonSpirit Health",
-          "ccn": "051332",
-          "state": "CA",
-          "city": "GLENDALE",
-          "identity_sources": [
-            "pos"
           ]
         },
         {
@@ -688,6 +704,20 @@
           "taxonomy": "261QP2300X",
           "identity_sources": [
             "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "dvh-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://dvh-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Desert Valley Hospital",
+          "npi": "1851396576",
+          "ccn": "050709",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos_via_nppes",
             "nppes"
           ]
         },
@@ -957,20 +987,6 @@
           ]
         },
         {
-          "endpoint_id": "gmhapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://gmhapi.meditech.cloud:443/v1/uscore/R4",
-          "managing_organization_name": "Grady Memorial Hospital",
-          "npi": "1538169198",
-          "ccn": "370054",
-          "state": "UT",
-          "city": "West Jordan",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapis-live01.grhd.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.grhd.org:443/v1/uscore/R4",
           "managing_organization_name": "Grand River Hospital District",
@@ -1037,6 +1053,18 @@
           "taxonomy": "3336C0004X",
           "identity_sources": [
             "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "hmc-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://hmc-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Harlingen Medical Center",
+          "npi": "1831302272",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "174400000X",
+          "identity_sources": [
             "nppes"
           ]
         },
@@ -1128,6 +1156,20 @@
           "managing_organization_name": "Holland Bloorview Kids Rehabilitation Hospital",
           "state": "ON",
           "city": "Toronto"
+        },
+        {
+          "endpoint_id": "mtrestapis-live001.holyokehealth.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live001.holyokehealth.com/v1/uscore/R4",
+          "managing_organization_name": "Holyoke Medical Center, Inc.",
+          "npi": "1750395737",
+          "ccn": "220024",
+          "state": "MA",
+          "city": "HOLYOKE",
+          "taxonomy": "261QM0850X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
         },
         {
           "endpoint_id": "hospitaldamasapi.meditech.cloud_v1_uscore_R4",
@@ -1293,6 +1335,20 @@
           ]
         },
         {
+          "endpoint_id": "mtrestapis-live01.kdmc.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.kdmc.org:443/v1/uscore/R4",
+          "managing_organization_name": "King's Daughters Medical Center",
+          "npi": "1972503464",
+          "ccn": "250057",
+          "state": "MS",
+          "city": "BROOKHAVEN",
+          "taxonomy": "341600000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "mtrestapis-live01.azkrmc.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.azkrmc.org:443/v1/uscore/R4",
           "managing_organization_name": "Kingman Regional Medical Center",
@@ -1436,14 +1492,50 @@
           ]
         },
         {
-          "endpoint_id": "bcchospitalapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://bcchospitalapi.meditech.cloud:443/v1/uscore/R4",
+          "endpoint_id": "russellmedcenterapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://russellmedcenterapi.meditech.cloud:443/v1/uscore/R4",
           "managing_organization_name": "MaaS MEDITECH Hosted Pod 009",
-          "ccn": "491300",
-          "state": "VA",
-          "city": "HOT SPRINGS",
+          "ccn": "010065",
+          "state": "MA",
+          "city": "Westwood",
           "identity_sources": [
             "pos"
+          ]
+        },
+        {
+          "endpoint_id": "schhsapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://schhsapi.meditech.cloud:443/v1/uscore/R4",
+          "managing_organization_name": "MaaS MEDITECH Hosted Pod 009",
+          "ccn": "410008",
+          "state": "MA",
+          "city": "Westwood",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "thebellevuehospitalapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://thebellevuehospitalapi.meditech.cloud:443/v1/uscore/R4",
+          "managing_organization_name": "MaaS MEDITECH Hosted Pod 009",
+          "ccn": "360107",
+          "state": "OH",
+          "city": "BELLEVUE",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "gmhapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://gmhapi.meditech.cloud:443/v1/uscore/R4",
+          "managing_organization_name": "MaaS MEDITECH Hosted Pod 010",
+          "npi": "1538169198",
+          "ccn": "370054",
+          "state": "UT",
+          "city": "West Jordan",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
           ]
         },
         {
@@ -1453,17 +1545,6 @@
           "ccn": "031317",
           "state": "AZ",
           "city": "PARKER",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "moabrmcapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://moabrmcapi.meditech.cloud:443/v1/uscore/R4",
-          "managing_organization_name": "MaaS MEDITECH Hosted Pod 010",
-          "ccn": "461302",
-          "state": "UT",
-          "city": "West Jordan",
           "identity_sources": [
             "pos"
           ]
@@ -1533,6 +1614,20 @@
           "state": "OH",
           "city": "BELLEFONTAINE",
           "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-mmh.app.medcity.net_v1_uscore_R4",
+          "address": "https://mtrestapis-mmh.app.medcity.net:443/v1/uscore/R4",
+          "managing_organization_name": "Massac Memorial Hospital",
+          "npi": "1790788578",
+          "ccn": "141323",
+          "state": "IL",
+          "city": "METROPOLIS",
+          "taxonomy": "314000000X",
           "identity_sources": [
             "pos",
             "nppes"
@@ -1648,6 +1743,17 @@
           ]
         },
         {
+          "endpoint_id": "mtrestapis-live01.lawrencegeneral.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.lawrencegeneral.org:443/v1/uscore/R4",
+          "managing_organization_name": "Merrimack Health - Lawrence Hospital",
+          "ccn": "220010",
+          "state": "MA",
+          "city": "LAWRENCE",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
           "endpoint_id": "mbmcapi.meditech.cloud_v1_uscore_R4",
           "address": "https://mbmcapi.meditech.cloud:443/v1/uscore/R4",
           "managing_organization_name": "Mile Bluff Medical Center",
@@ -1673,6 +1779,29 @@
           "identity_sources": [
             "pos",
             "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mrtx-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://mrtx-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Mission Regional Medical Center",
+          "npi": "1992752315",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "moabrmcapi.meditech.cloud_v1_uscore_R4",
+          "address": "https://moabrmcapi.meditech.cloud:443/v1/uscore/R4",
+          "managing_organization_name": "Moab Regional Hospital",
+          "ccn": "461302",
+          "state": "UT",
+          "city": "West Jordan",
+          "identity_sources": [
+            "pos"
           ]
         },
         {
@@ -1857,6 +1986,18 @@
           ]
         },
         {
+          "endpoint_id": "mtexprestapis-live.nmchbr.com_v1_uscore_R4",
+          "address": "https://mtexprestapis-live.nmchbr.com:443/v1/uscore/R4",
+          "managing_organization_name": "NMC Operating Company, LLC dba The Spine Hospital of Louisiana",
+          "npi": "1932204427",
+          "state": "LA",
+          "city": "Baton Rouge",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "narmcapi.meditech.cloud_v1_uscore_R4",
           "address": "https://narmcapi.meditech.cloud:443/v1/uscore/R4",
           "managing_organization_name": "North Arkansas Regional Medical Center",
@@ -1893,6 +2034,20 @@
           "city": "GRAND MARAIS",
           "identity_sources": [
             "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.nmhcare.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.nmhcare.org:443/v1/uscore/R4",
+          "managing_organization_name": "Northern Montana Hospital",
+          "npi": "1427059070",
+          "ccn": "271348",
+          "state": "MT",
+          "city": "HAVRE",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
           ]
         },
         {
@@ -2017,6 +2172,20 @@
           ]
         },
         {
+          "endpoint_id": "pvh-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://pvh-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Paradise Valley Hospital",
+          "npi": "1598756710",
+          "ccn": "050024",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos_via_nppes",
+            "nppes"
+          ]
+        },
+        {
           "endpoint_id": "mtapi-live01.pellahealth.org_v1_uscore_R4",
           "address": "https://mtapi-live01.pellahealth.org/v1/uscore/R4",
           "managing_organization_name": "Pella Regional Health Center",
@@ -2136,6 +2305,17 @@
           ]
         },
         {
+          "endpoint_id": "prmc-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://prmc-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Prime Healthcare Services, Inc.",
+          "ccn": "170146",
+          "state": "KS",
+          "city": "KANSAS CITY",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
           "endpoint_id": "mtrestapis-live01.rfgh.net_v1_uscore_R4",
           "address": "https://mtrestapis-live01.rfgh.net:443/v1/uscore/R4",
           "managing_organization_name": "Redington-Fairview General Hospital",
@@ -2248,17 +2428,6 @@
           "ccn": "181330",
           "state": "KY",
           "city": "RUSSELL SPRINGS",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "russellmedcenterapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://russellmedcenterapi.meditech.cloud:443/v1/uscore/R4",
-          "managing_organization_name": "Russell Medical Center",
-          "ccn": "010065",
-          "state": "MA",
-          "city": "Westwood",
           "identity_sources": [
             "pos"
           ]
@@ -2419,17 +2588,6 @@
           "identity_sources": [
             "pos",
             "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "schhsapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://schhsapi.meditech.cloud:443/v1/uscore/R4",
-          "managing_organization_name": "South County Ambulatory",
-          "ccn": "410008",
-          "state": "MA",
-          "city": "Westwood",
-          "identity_sources": [
-            "pos"
           ]
         },
         {
@@ -2619,17 +2777,6 @@
           ]
         },
         {
-          "endpoint_id": "thebellevuehospitalapi.meditech.cloud_v1_uscore_R4",
-          "address": "https://thebellevuehospitalapi.meditech.cloud:443/v1/uscore/R4",
-          "managing_organization_name": "The Bellevue Hospital",
-          "ccn": "360107",
-          "state": "OH",
-          "city": "BELLEVUE",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
           "endpoint_id": "bethanychildrensapi.meditech.cloud_v1_uscore_R4",
           "address": "https://bethanychildrensapi.meditech.cloud:443/v1/uscore/R4",
           "managing_organization_name": "The Children's Center, Inc. d/b/a Bethany Children's Health Center",
@@ -2809,14 +2956,14 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-live01.valleypres.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.valleypres.org:443/v1/uscore/R4",
-          "managing_organization_name": "Valley Presbyterian Hospital",
-          "npi": "1578529285",
-          "ccn": "050126",
-          "state": "CA",
-          "city": "VAN NUYS",
-          "taxonomy": "273Y00000X",
+          "endpoint_id": "mtrestapis-explive01.warnerhospital.org_v1_uscore_R4",
+          "address": "https://mtrestapis-explive01.warnerhospital.org:443/v1/uscore/R4",
+          "managing_organization_name": "Warner Hospital and Health Services",
+          "npi": "1851306625",
+          "ccn": "141303",
+          "state": "IL",
+          "city": "CLINTON",
+          "taxonomy": "261QH0100X",
           "identity_sources": [
             "pos",
             "nppes"
@@ -2940,18 +3087,22 @@
         }
       ],
       "state_distribution": {
-        "CA": 12,
-        "IL": 12,
+        "CA": 14,
+        "IL": 14,
         "TX": 11,
         "NE": 10,
         "OK": 9,
-        "MO": 9,
         "OH": 9,
+        "MA": 8,
+        "MO": 8,
         "WA": 8,
-        "PR": 7,
-        "AR": 7
+        "KS": 8
       },
       "recognizable_members": [
+        {
+          "name": "MaaS MEDITECH Hosted Pod 009",
+          "endpoint_count": 3
+        },
         {
           "name": "Holland Bloorview Kids Rehabilitation Hospital",
           "endpoint_count": 2
@@ -2987,524 +3138,13 @@
         {
           "name": "Appling Hospital",
           "endpoint_count": 1
-        },
-        {
-          "name": "Beauregard Health System",
-          "endpoint_count": 1
         }
       ]
     },
     {
       "cluster_id": "meditech-cluster-B",
       "modal": false,
-      "endpoint_count": 31,
-      "shape_hash": "sha256:401d772a1b3570e9",
-      "resources_advertised": [
-        "AllergyIntolerance",
-        "CarePlan",
-        "CareTeam",
-        "Condition",
-        "Device",
-        "DiagnosticReport",
-        "DocumentReference",
-        "Encounter",
-        "Goal",
-        "Group",
-        "Immunization",
-        "Location",
-        "MedicationRequest",
-        "Observation",
-        "Organization",
-        "Patient",
-        "Practitioner",
-        "PractitionerRole",
-        "Procedure",
-        "Provenance",
-        "ValueSet"
-      ],
-      "supported_profiles_total": 36,
-      "supported_profiles": [
-        "bmi",
-        "bodyheight",
-        "bodytemp",
-        "bodyweight",
-        "bp",
-        "headcircum",
-        "heartrate",
-        "oxygensat",
-        "resprate",
-        "shareablevalueset",
-        "vitalspanel",
-        "head-occipital-frontal-circumference-percentile",
-        "pediatric-bmi-for-age",
-        "pediatric-weight-for-height",
-        "us-core-allergyintolerance",
-        "us-core-careplan",
-        "us-core-careteam",
-        "us-core-condition",
-        "us-core-diagnosticreport-lab",
-        "us-core-diagnosticreport-note",
-        "us-core-documentreference",
-        "us-core-encounter",
-        "us-core-goal",
-        "us-core-immunization",
-        "us-core-implantable-device",
-        "us-core-location",
-        "us-core-medicationrequest",
-        "us-core-observation-lab",
-        "us-core-organization",
-        "us-core-patient",
-        "us-core-practitioner",
-        "us-core-practitionerrole",
-        "us-core-procedure",
-        "us-core-provenance",
-        "us-core-pulse-oximetry",
-        "us-core-smokingstatus"
-      ],
-      "example_endpoint_id": "ehimtrestapi-live.hhsc.org_v1_uscore_R4",
-      "example_endpoint_address": "https://ehimtrestapi-live.hhsc.org:443/v1/uscore/R4",
-      "endpoints": [
-        {
-          "endpoint_id": "mtrestapis-live01.amccares.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.amccares.org:443/v1/uscore/R4",
-          "managing_organization_name": "Adirondack Medical Center",
-          "npi": "1699709576",
-          "state": "NY",
-          "city": "Saranac Lake",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live03.via-christi.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live03.via-christi.org:443/v1/uscore/R4",
-          "managing_organization_name": "Ascension Health Resource and Supply Management Group, LLC",
-          "ccn": "170142",
-          "state": "KS",
-          "city": "MANHATTAN",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.via-christi.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.via-christi.org:443/v1/uscore/R4",
-          "managing_organization_name": "Ascension Via Christi Health System",
-          "ccn": "170142",
-          "state": "KS",
-          "city": "MANHATTAN",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live.bmcf.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live.bmcf.com:443/v1/uscore/R4",
-          "managing_organization_name": "Baylor Scott and White Medical Center-Frisco",
-          "npi": "1285881789",
-          "ccn": "450853",
-          "state": "TX",
-          "city": "FRISCO",
-          "taxonomy": "273R00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.blythedale.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.blythedale.org:443/v1/uscore/R4",
-          "managing_organization_name": "Blythedale Children's Hospital",
-          "ccn": "333301",
-          "state": "NY",
-          "city": "VALHALLA",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.crmcinc.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.crmcinc.org:443/v1/uscore/R4",
-          "managing_organization_name": "Coffeyville Regional Medical Center",
-          "npi": "1285600379",
-          "state": "KS",
-          "city": "Coffeyville",
-          "taxonomy": "282NR1301X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.svhealthcare.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.svhealthcare.org:443/v1/uscore/R4",
-          "managing_organization_name": "Dartmouth Health",
-          "ccn": "470012",
-          "state": "VT",
-          "city": "BENNINGTON",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "eloh-mapilive.primehealthcare.com_v1_uscore_R4",
-          "address": "https://eloh-mapilive.primehealthcare.com:443/v1/uscore/R4",
-          "managing_organization_name": "East Liverpool City Hospital",
-          "npi": "1063764371",
-          "ccn": "360096",
-          "state": "CA",
-          "city": "Ontario",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "pos_via_nppes",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.northbrookbhh.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.northbrookbhh.com:443/v1/uscore/R4",
-          "managing_organization_name": "Elmwood Hills Healthcare Center",
-          "npi": "1033547161",
-          "ccn": "315159",
-          "state": "NJ",
-          "city": "BLACKWOOD",
-          "taxonomy": "314000000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.emersonhosp.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.emersonhosp.org:443/v1/uscore/R4",
-          "managing_organization_name": "Emerson Hospital",
-          "npi": "1093793036",
-          "ccn": "220084",
-          "state": "MA",
-          "city": "W CONCORD",
-          "taxonomy": "282NR1301X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.flhealth.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.flhealth.org:443/v1/uscore/R4",
-          "managing_organization_name": "Finger Lakes Healthcare",
-          "ccn": "330058",
-          "state": "NY",
-          "city": "GENEVA",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.granvillemedical.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.granvillemedical.com:443/v1/uscore/R4",
-          "managing_organization_name": "Granville Health System",
-          "npi": "1811999055",
-          "ccn": "340127",
-          "state": "NC",
-          "city": "OXFORD",
-          "taxonomy": "261QR1300X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "ehimtrestapi-live.hhsc.org_v1_uscore_R4",
-          "address": "https://ehimtrestapi-live.hhsc.org:443/v1/uscore/R4",
-          "managing_organization_name": "Hilo Benioff Medical Center",
-          "npi": "1962584060",
-          "ccn": "120005",
-          "state": "HI",
-          "city": "HILO",
-          "taxonomy": "282N00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live001.holyokehealth.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live001.holyokehealth.com/v1/uscore/R4",
-          "managing_organization_name": "Holyoke Medical Center, Inc.",
-          "npi": "1750395737",
-          "ccn": "220024",
-          "state": "MA",
-          "city": "HOLYOKE",
-          "taxonomy": "261QM0850X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.hscbpr.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.hscbpr.org:443/v1/uscore/R4",
-          "managing_organization_name": "Hospital San Carlos Borromeo",
-          "npi": "1780286542",
-          "ccn": "400111",
-          "state": "PR",
-          "city": "MOCA",
-          "taxonomy": "282NR1301X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.orthoindy.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.orthoindy.com:443/v1/uscore/R4",
-          "managing_organization_name": "Indiana Orthopaedic Hospital",
-          "npi": "1508979683",
-          "state": "IN",
-          "city": "Indianapolis",
-          "taxonomy": "284300000X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.interiorhealth.ca_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.interiorhealth.ca:443/v1/uscore/R4",
-          "managing_organization_name": "Interior Health Authority",
-          "state": "BC",
-          "city": "Kelowna"
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.kdmc.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.kdmc.org:443/v1/uscore/R4",
-          "managing_organization_name": "King's Daughters Medical Center",
-          "npi": "1972503464",
-          "ccn": "250057",
-          "state": "MS",
-          "city": "BROOKHAVEN",
-          "taxonomy": "341600000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.kirbyhealth.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.kirbyhealth.org:443/v1/uscore/R4",
-          "managing_organization_name": "Kirby Medical Center",
-          "npi": "1730179847",
-          "ccn": "141301",
-          "state": "IL",
-          "city": "MONTICELLO",
-          "taxonomy": "282NC0060X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.lanermc.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.lanermc.org:443/v1/uscore/R4",
-          "managing_organization_name": "Lane Regional Medical Center",
-          "npi": "1255087128",
-          "ccn": "190020",
-          "state": "LA",
-          "city": "ZACHARY",
-          "taxonomy": "133V00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.lecomhealth.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.lecomhealth.com:443/v1/uscore/R4",
-          "managing_organization_name": "LECOM Health",
-          "npi": "1124181953",
-          "state": "PA",
-          "city": "Erie",
-          "taxonomy": "103TC2200X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live02.lecomhealth.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live02.lecomhealth.com:443/v1/uscore/R4",
-          "managing_organization_name": "LECOM Health",
-          "npi": "1124181953",
-          "state": "PA",
-          "city": "Erie",
-          "taxonomy": "103TC2200X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.lourdeshealth.net_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.lourdeshealth.net:443/v1/uscore/R4",
-          "managing_organization_name": "Lifepoint Corporate Services, General Partnership",
-          "ccn": "501337",
-          "state": "WA",
-          "city": "PASCO",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.mbhdq.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.mbhdq.com:443/v1/uscore/R4",
-          "managing_organization_name": "Marshall Browning Hospital",
-          "npi": "1821099441",
-          "ccn": "141331",
-          "state": "IL",
-          "city": "DU QUOIN",
-          "taxonomy": "282NC0060X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.lawrencegeneral.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.lawrencegeneral.org:443/v1/uscore/R4",
-          "managing_organization_name": "Merrimack Health - Lawrence Hospital",
-          "ccn": "220010",
-          "state": "MA",
-          "city": "LAWRENCE",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.othellocommunityhospital.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.othellocommunityhospital.org/v1/uscore/R4",
-          "managing_organization_name": "Othello Community Hospital",
-          "ccn": "501318",
-          "state": "WA",
-          "city": "OTHELLO",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.petersonhealth.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.petersonhealth.com:443/v1/uscore/R4",
-          "managing_organization_name": "Peterson Regional Medical Center",
-          "npi": "1780746339",
-          "ccn": "450007",
-          "state": "TX",
-          "city": "KERRVILLE",
-          "taxonomy": "305S00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.redlandshospital.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.redlandshospital.org:443/v1/uscore/R4",
-          "managing_organization_name": "Redlands Community Hospital",
-          "npi": "1174570725",
-          "ccn": "050272",
-          "state": "CA",
-          "city": "REDLANDS",
-          "taxonomy": "174400000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.rmlsh.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.rmlsh.org:443/v1/uscore/R4",
-          "managing_organization_name": "RML Specialty",
-          "state": "IL",
-          "city": "HINSDALE"
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.sampsonrmc.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.sampsonrmc.org:443/v1/uscore/R4",
-          "managing_organization_name": "Sampson Regional Medical Center",
-          "ccn": "340024",
-          "state": "NC",
-          "city": "CLINTON",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.united-medicalcenter.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.united-medicalcenter.com:443/v1/uscore/R4",
-          "managing_organization_name": "United Medical Center",
-          "npi": "1255585410",
-          "state": "DC",
-          "city": "Washington",
-          "taxonomy": "314000000X",
-          "identity_sources": [
-            "nppes"
-          ]
-        }
-      ],
-      "state_distribution": {
-        "NY": 3,
-        "KS": 3,
-        "MA": 3,
-        "IL": 3,
-        "TX": 2,
-        "CA": 2,
-        "NC": 2,
-        "PA": 2,
-        "WA": 2,
-        "VT": 1
-      },
-      "recognizable_members": [
-        {
-          "name": "LECOM Health",
-          "endpoint_count": 2
-        },
-        {
-          "name": "Adirondack Medical Center",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Ascension Via Christi Health System",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Baylor Scott and White Medical Center-Frisco",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Blythedale Children's Hospital",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Coffeyville Regional Medical Center",
-          "endpoint_count": 1
-        },
-        {
-          "name": "East Liverpool City Hospital",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Elmwood Hills Healthcare Center",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Emerson Hospital",
-          "endpoint_count": 1
-        },
-        {
-          "name": "Finger Lakes Healthcare",
-          "endpoint_count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id": "meditech-cluster-C",
-      "modal": false,
-      "endpoint_count": 29,
+      "endpoint_count": 27,
       "shape_hash": "sha256:e0b59cee6ff82efd",
       "resources_advertised": [
         "AllergyIntolerance",
@@ -3646,20 +3286,6 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-live01.colquittregional.com_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.colquittregional.com:443/v1/uscore/R4",
-          "managing_organization_name": "Colquitt Regional Medical Center",
-          "npi": "1013967009",
-          "ccn": "110105",
-          "state": "GA",
-          "city": "MOULTRIE",
-          "taxonomy": "3336C0003X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapis-live01.ecmc.edu_v1_uscore_R4",
           "address": "https://mtrestapis-live01.ecmc.edu:443/v1/uscore/R4",
           "managing_organization_name": "Erie County Medical Center",
@@ -3758,18 +3384,6 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-live01.oncologicopr.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.oncologicopr.org:443/v1/uscore/R4",
-          "managing_organization_name": "Liga Puertorriquena contra el Cancer",
-          "npi": "1407852338",
-          "state": "PR",
-          "city": "Rio Piedras",
-          "taxonomy": "284300000X",
-          "identity_sources": [
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapis-live01.cabinetpeaks.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.cabinetpeaks.org:443/v1/uscore/R4",
           "managing_organization_name": "Logan Health",
@@ -3783,20 +3397,6 @@
         {
           "endpoint_id": "mtrestapis-live01.krh.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.krh.org:443/v1/uscore/R4",
-          "managing_organization_name": "Logan Health",
-          "npi": "1790738284",
-          "ccn": "270051",
-          "state": "MT",
-          "city": "KALISPELL",
-          "taxonomy": "103T00000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.stlukehealthcare.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.stlukehealthcare.org:443/v1/uscore/R4",
           "managing_organization_name": "Logan Health",
           "npi": "1790738284",
           "ccn": "270051",
@@ -3879,15 +3479,22 @@
           "city": "Dallas"
         },
         {
-          "endpoint_id": "mtrestapis-live02.steward.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live02.steward.org:443/v1/uscore/R4",
+          "endpoint_id": "mtrestapis-live04.steward.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live04.steward.org:443/v1/uscore/R4",
           "managing_organization_name": "Steward Health Care System LLC",
           "state": "TX",
           "city": "Dallas"
         },
         {
-          "endpoint_id": "mtrestapis-live03.steward.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live03.steward.org:443/v1/uscore/R4",
+          "endpoint_id": "mtrestapis-live05.steward.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live05.steward.org:443/v1/uscore/R4",
+          "managing_organization_name": "Steward Health Care System LLC",
+          "state": "TX",
+          "city": "Dallas"
+        },
+        {
+          "endpoint_id": "mtrestapis-live06.steward.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live06.steward.org:443/v1/uscore/R4",
           "managing_organization_name": "Steward Health Care System LLC",
           "state": "TX",
           "city": "Dallas"
@@ -3933,25 +3540,25 @@
         }
       ],
       "state_distribution": {
-        "TX": 4,
-        "MT": 3,
+        "TX": 5,
         "KS": 2,
         "CT": 2,
-        "PR": 2,
+        "MT": 2,
         "OK": 2,
         "OH": 2,
         "NH": 1,
         "FL": 1,
-        "RI": 1
+        "RI": 1,
+        "NE": 1
       },
       "recognizable_members": [
         {
-          "name": "Logan Health",
-          "endpoint_count": 3
+          "name": "Steward Health Care System LLC",
+          "endpoint_count": 4
         },
         {
-          "name": "Steward Health Care System LLC",
-          "endpoint_count": 3
+          "name": "Logan Health",
+          "endpoint_count": 2
         },
         {
           "name": "Androscoggin Valley Hospital",
@@ -3970,10 +3577,6 @@
           "endpoint_count": 1
         },
         {
-          "name": "Colquitt Regional Medical Center",
-          "endpoint_count": 1
-        },
-        {
           "name": "Erie County Medical Center",
           "endpoint_count": 1
         },
@@ -3984,13 +3587,460 @@
         {
           "name": "Gaylord Hospital",
           "endpoint_count": 1
+        },
+        {
+          "name": "Graham Hospital",
+          "endpoint_count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id": "meditech-cluster-C",
+      "modal": false,
+      "endpoint_count": 26,
+      "shape_hash": "sha256:401d772a1b3570e9",
+      "resources_advertised": [
+        "AllergyIntolerance",
+        "CarePlan",
+        "CareTeam",
+        "Condition",
+        "Device",
+        "DiagnosticReport",
+        "DocumentReference",
+        "Encounter",
+        "Goal",
+        "Group",
+        "Immunization",
+        "Location",
+        "MedicationRequest",
+        "Observation",
+        "Organization",
+        "Patient",
+        "Practitioner",
+        "PractitionerRole",
+        "Procedure",
+        "Provenance",
+        "ValueSet"
+      ],
+      "supported_profiles_total": 36,
+      "supported_profiles": [
+        "bmi",
+        "bodyheight",
+        "bodytemp",
+        "bodyweight",
+        "bp",
+        "headcircum",
+        "heartrate",
+        "oxygensat",
+        "resprate",
+        "shareablevalueset",
+        "vitalspanel",
+        "head-occipital-frontal-circumference-percentile",
+        "pediatric-bmi-for-age",
+        "pediatric-weight-for-height",
+        "us-core-allergyintolerance",
+        "us-core-careplan",
+        "us-core-careteam",
+        "us-core-condition",
+        "us-core-diagnosticreport-lab",
+        "us-core-diagnosticreport-note",
+        "us-core-documentreference",
+        "us-core-encounter",
+        "us-core-goal",
+        "us-core-immunization",
+        "us-core-implantable-device",
+        "us-core-location",
+        "us-core-medicationrequest",
+        "us-core-observation-lab",
+        "us-core-organization",
+        "us-core-patient",
+        "us-core-practitioner",
+        "us-core-practitionerrole",
+        "us-core-procedure",
+        "us-core-provenance",
+        "us-core-pulse-oximetry",
+        "us-core-smokingstatus"
+      ],
+      "example_endpoint_id": "cvmc-mapilive.primehealthcare.com_v1_uscore_R4",
+      "example_endpoint_address": "https://cvmc-mapilive.primehealthcare.com:443/v1/uscore/R4",
+      "endpoints": [
+        {
+          "endpoint_id": "mtrestapis-live01.amccares.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.amccares.org:443/v1/uscore/R4",
+          "managing_organization_name": "Adirondack Medical Center",
+          "npi": "1699709576",
+          "state": "NY",
+          "city": "Saranac Lake",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live03.via-christi.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live03.via-christi.org:443/v1/uscore/R4",
+          "managing_organization_name": "Ascension Health Resource and Supply Management Group, LLC",
+          "ccn": "170142",
+          "state": "KS",
+          "city": "MANHATTAN",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.via-christi.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.via-christi.org:443/v1/uscore/R4",
+          "managing_organization_name": "Ascension Via Christi Health System",
+          "ccn": "170142",
+          "state": "KS",
+          "city": "MANHATTAN",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live.bmcf.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live.bmcf.com:443/v1/uscore/R4",
+          "managing_organization_name": "Baylor Scott and White Medical Center-Frisco",
+          "npi": "1285881789",
+          "ccn": "450853",
+          "state": "TX",
+          "city": "FRISCO",
+          "taxonomy": "273R00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.blythedale.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.blythedale.org:443/v1/uscore/R4",
+          "managing_organization_name": "Blythedale Children's Hospital",
+          "ccn": "333301",
+          "state": "NY",
+          "city": "VALHALLA",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "cvmc-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://cvmc-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "Chino Valley Medical Center",
+          "npi": "1265708572",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "261QP2300X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.crmcinc.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.crmcinc.org:443/v1/uscore/R4",
+          "managing_organization_name": "Coffeyville Regional Medical Center",
+          "npi": "1285600379",
+          "state": "KS",
+          "city": "Coffeyville",
+          "taxonomy": "282NR1301X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.svhealthcare.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.svhealthcare.org:443/v1/uscore/R4",
+          "managing_organization_name": "Dartmouth Health",
+          "ccn": "470012",
+          "state": "VT",
+          "city": "BENNINGTON",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "eloh-mapilive.primehealthcare.com_v1_uscore_R4",
+          "address": "https://eloh-mapilive.primehealthcare.com:443/v1/uscore/R4",
+          "managing_organization_name": "East Liverpool City Hospital",
+          "npi": "1063764371",
+          "ccn": "360096",
+          "state": "CA",
+          "city": "Ontario",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos_via_nppes",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.northbrookbhh.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.northbrookbhh.com:443/v1/uscore/R4",
+          "managing_organization_name": "Elmwood Hills Healthcare Center",
+          "npi": "1033547161",
+          "ccn": "315159",
+          "state": "NJ",
+          "city": "BLACKWOOD",
+          "taxonomy": "314000000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.emersonhosp.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.emersonhosp.org:443/v1/uscore/R4",
+          "managing_organization_name": "Emerson Hospital",
+          "npi": "1093793036",
+          "ccn": "220084",
+          "state": "MA",
+          "city": "W CONCORD",
+          "taxonomy": "282NR1301X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.granvillemedical.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.granvillemedical.com:443/v1/uscore/R4",
+          "managing_organization_name": "Granville Health System",
+          "npi": "1811999055",
+          "ccn": "340127",
+          "state": "NC",
+          "city": "OXFORD",
+          "taxonomy": "261QR1300X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.hscbpr.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.hscbpr.org:443/v1/uscore/R4",
+          "managing_organization_name": "Hospital San Carlos Borromeo",
+          "npi": "1780286542",
+          "ccn": "400111",
+          "state": "PR",
+          "city": "MOCA",
+          "taxonomy": "282NR1301X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.interiorhealth.ca_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.interiorhealth.ca:443/v1/uscore/R4",
+          "managing_organization_name": "Interior Health Authority",
+          "state": "BC",
+          "city": "Kelowna"
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.kirbyhealth.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.kirbyhealth.org:443/v1/uscore/R4",
+          "managing_organization_name": "Kirby Medical Center",
+          "npi": "1730179847",
+          "ccn": "141301",
+          "state": "IL",
+          "city": "MONTICELLO",
+          "taxonomy": "282NC0060X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.lanermc.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.lanermc.org:443/v1/uscore/R4",
+          "managing_organization_name": "Lane Regional Medical Center",
+          "npi": "1255087128",
+          "ccn": "190020",
+          "state": "LA",
+          "city": "ZACHARY",
+          "taxonomy": "133V00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.lecomhealth.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.lecomhealth.com:443/v1/uscore/R4",
+          "managing_organization_name": "LECOM Health",
+          "npi": "1124181953",
+          "state": "PA",
+          "city": "Erie",
+          "taxonomy": "103TC2200X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live02.lecomhealth.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live02.lecomhealth.com:443/v1/uscore/R4",
+          "managing_organization_name": "LECOM Health",
+          "npi": "1124181953",
+          "state": "PA",
+          "city": "Erie",
+          "taxonomy": "103TC2200X",
+          "identity_sources": [
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.lourdeshealth.net_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.lourdeshealth.net:443/v1/uscore/R4",
+          "managing_organization_name": "Lifepoint Corporate Services, General Partnership",
+          "ccn": "501337",
+          "state": "WA",
+          "city": "PASCO",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.mbhdq.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.mbhdq.com:443/v1/uscore/R4",
+          "managing_organization_name": "Marshall Browning Hospital",
+          "npi": "1821099441",
+          "ccn": "141331",
+          "state": "IL",
+          "city": "DU QUOIN",
+          "taxonomy": "282NC0060X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.othellocommunityhospital.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.othellocommunityhospital.org/v1/uscore/R4",
+          "managing_organization_name": "Othello Community Hospital",
+          "ccn": "501318",
+          "state": "WA",
+          "city": "OTHELLO",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.petersonhealth.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.petersonhealth.com:443/v1/uscore/R4",
+          "managing_organization_name": "Peterson Regional Medical Center",
+          "npi": "1780746339",
+          "ccn": "450007",
+          "state": "TX",
+          "city": "KERRVILLE",
+          "taxonomy": "305S00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.redlandshospital.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.redlandshospital.org:443/v1/uscore/R4",
+          "managing_organization_name": "Redlands Community Hospital",
+          "npi": "1174570725",
+          "ccn": "050272",
+          "state": "CA",
+          "city": "REDLANDS",
+          "taxonomy": "174400000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.rmlsh.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.rmlsh.org:443/v1/uscore/R4",
+          "managing_organization_name": "RML Specialty",
+          "state": "IL",
+          "city": "HINSDALE"
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.sampsonrmc.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.sampsonrmc.org:443/v1/uscore/R4",
+          "managing_organization_name": "Sampson Regional Medical Center",
+          "ccn": "340024",
+          "state": "NC",
+          "city": "CLINTON",
+          "identity_sources": [
+            "pos"
+          ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.united-medicalcenter.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.united-medicalcenter.com:443/v1/uscore/R4",
+          "managing_organization_name": "United Medical Center",
+          "npi": "1255585410",
+          "state": "DC",
+          "city": "Washington",
+          "taxonomy": "314000000X",
+          "identity_sources": [
+            "nppes"
+          ]
+        }
+      ],
+      "state_distribution": {
+        "KS": 3,
+        "CA": 3,
+        "IL": 3,
+        "NY": 2,
+        "TX": 2,
+        "NC": 2,
+        "PA": 2,
+        "WA": 2,
+        "VT": 1,
+        "NJ": 1
+      },
+      "recognizable_members": [
+        {
+          "name": "LECOM Health",
+          "endpoint_count": 2
+        },
+        {
+          "name": "Adirondack Medical Center",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Ascension Via Christi Health System",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Baylor Scott and White Medical Center-Frisco",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Blythedale Children's Hospital",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Chino Valley Medical Center",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Coffeyville Regional Medical Center",
+          "endpoint_count": 1
+        },
+        {
+          "name": "East Liverpool City Hospital",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Elmwood Hills Healthcare Center",
+          "endpoint_count": 1
+        },
+        {
+          "name": "Emerson Hospital",
+          "endpoint_count": 1
         }
       ]
     },
     {
       "cluster_id": "meditech-cluster-D",
       "modal": false,
-      "endpoint_count": 27,
+      "endpoint_count": 23,
       "shape_hash": "sha256:27dc0699837ed486",
       "resources_advertised": [
         "AllergyIntolerance",
@@ -4147,17 +4197,6 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-live01.emhealth.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.emhealth.org:443/v1/uscore/R4",
-          "managing_organization_name": "Ephraim McDowell Health, Inc.",
-          "ccn": "180048",
-          "state": "KY",
-          "city": "DANVILLE",
-          "identity_sources": [
-            "pos"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapis-live01.goshenhealth.com_v1_uscore_R4",
           "address": "https://mtrestapis-live01.goshenhealth.com:443/v1/uscore/R4",
           "managing_organization_name": "Goshen Health",
@@ -4226,20 +4265,6 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-mmh.app.medcity.net_v1_uscore_R4",
-          "address": "https://mtrestapis-mmh.app.medcity.net:443/v1/uscore/R4",
-          "managing_organization_name": "Massac Memorial Hospital",
-          "npi": "1790788578",
-          "ccn": "141323",
-          "state": "IL",
-          "city": "METROPOLIS",
-          "taxonomy": "314000000X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapi-live01.mhccwyo.org_v1_uscore_R4",
           "address": "https://mtrestapi-live01.mhccwyo.org:443/v1/uscore/R4",
           "managing_organization_name": "Memorial Hospital of Converse County",
@@ -4273,20 +4298,6 @@
           "state": "VT",
           "city": "SAINT JOHNSBURY",
           "taxonomy": "282NC0060X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
-          "endpoint_id": "mtrestapis-live01.nmhcare.org_v1_uscore_R4",
-          "address": "https://mtrestapis-live01.nmhcare.org:443/v1/uscore/R4",
-          "managing_organization_name": "Northern Montana Hospital",
-          "npi": "1427059070",
-          "ccn": "271348",
-          "state": "MT",
-          "city": "HAVRE",
-          "taxonomy": "282N00000X",
           "identity_sources": [
             "pos",
             "nppes"
@@ -4368,20 +4379,6 @@
           ]
         },
         {
-          "endpoint_id": "mtrestapis-explive01.warnerhospital.org_v1_uscore_R4",
-          "address": "https://mtrestapis-explive01.warnerhospital.org:443/v1/uscore/R4",
-          "managing_organization_name": "Warner Hospital and Health Services",
-          "npi": "1851306625",
-          "ccn": "141303",
-          "state": "IL",
-          "city": "CLINTON",
-          "taxonomy": "261QH0100X",
-          "identity_sources": [
-            "pos",
-            "nppes"
-          ]
-        },
-        {
           "endpoint_id": "mtrestapis-live01.wmed.org_v1_uscore_R4",
           "address": "https://mtrestapis-live01.wmed.org:443/v1/uscore/R4",
           "managing_organization_name": "Williamson County Hospital District",
@@ -4396,15 +4393,15 @@
       ],
       "state_distribution": {
         "TN": 4,
-        "IL": 3,
         "TX": 3,
         "MA": 2,
+        "IL": 1,
         "SC": 1,
         "MO": 1,
         "CA": 1,
-        "KY": 1,
         "IN": 1,
-        "KS": 1
+        "KS": 1,
+        "PR": 1
       },
       "recognizable_members": [
         {
@@ -4444,7 +4441,7 @@
           "endpoint_count": 1
         },
         {
-          "name": "Massac Memorial Hospital",
+          "name": "Memorial Hospital of Converse County",
           "endpoint_count": 1
         }
       ]
@@ -4452,7 +4449,7 @@
     {
       "cluster_id": "meditech-cluster-E",
       "modal": false,
-      "endpoint_count": 5,
+      "endpoint_count": 6,
       "shape_hash": "sha256:ddfad6b7f537e411",
       "resources_advertised": [
         "AllergyIntolerance",
@@ -4580,6 +4577,20 @@
           "identity_sources": [
             "nppes"
           ]
+        },
+        {
+          "endpoint_id": "mtrestapis-live01.smedok.com_v1_uscore_R4",
+          "address": "https://mtrestapis-live01.smedok.com:443/v1/uscore/R4",
+          "managing_organization_name": "Summit Medical Center",
+          "npi": "1356574560",
+          "ccn": "370225",
+          "state": "OK",
+          "city": "EDMOND",
+          "taxonomy": "282N00000X",
+          "identity_sources": [
+            "pos",
+            "nppes"
+          ]
         }
       ],
       "state_distribution": {
@@ -4587,7 +4598,8 @@
         "MI": 1,
         "NC": 1,
         "KS": 1,
-        "CA": 1
+        "CA": 1,
+        "OK": 1
       },
       "recognizable_members": [
         {
@@ -4609,13 +4621,17 @@
         {
           "name": "Sierra View Local Health Care District dba Sierra View Medical Center",
           "endpoint_count": 1
+        },
+        {
+          "name": "Summit Medical Center",
+          "endpoint_count": 1
         }
       ]
     },
     {
       "cluster_id": "meditech-cluster-F",
       "modal": false,
-      "endpoint_count": 4,
+      "endpoint_count": 5,
       "shape_hash": "sha256:886ba674fdcf07ab",
       "resources_advertised": [
         "AllergyIntolerance",
@@ -4645,6 +4661,17 @@
       "example_endpoint_id": "mtrestapis-live01.augustahealth.com_v1_uscore_R4",
       "example_endpoint_address": "https://mtrestapis-live01.augustahealth.com:443/v1/uscore/R4",
       "endpoints": [
+        {
+          "endpoint_id": "mtrestapis-live02.via-christi.org_v1_uscore_R4",
+          "address": "https://mtrestapis-live02.via-christi.org:443/v1/uscore/R4",
+          "managing_organization_name": "Ascension Via Christi Hospital Pittsburg, Inc.",
+          "ccn": "260023",
+          "state": "MO",
+          "city": "FESTUS",
+          "identity_sources": [
+            "pos"
+          ]
+        },
         {
           "endpoint_id": "mtrestapis-live01.augustahealth.com_v1_uscore_R4",
           "address": "https://mtrestapis-live01.augustahealth.com:443/v1/uscore/R4",
@@ -4701,6 +4728,7 @@
         }
       ],
       "state_distribution": {
+        "MO": 1,
         "VA": 1,
         "TX": 1,
         "MI": 1,
@@ -4720,6 +4748,10 @@
           "endpoint_count": 1
         },
         {
+          "name": "Ascension Via Christi Hospital Pittsburg, Inc.",
+          "endpoint_count": 1
+        },
+        {
           "name": "Augusta Health Care, Inc.",
           "endpoint_count": 1
         }
@@ -4728,7 +4760,7 @@
   ],
   "smart_config_drift": {
     "grant_types_supported_distribution": {
-      "[\"authorization_code\", \"client_credentials\", \"refresh_token\"]": 315
+      "[\"authorization_code\", \"client_credentials\", \"refresh_token\"]": 311
     },
     "capabilities_modal_set": [
       "authorize-post",
@@ -4751,211 +4783,211 @@
       "sso-openid-connect"
     ],
     "capabilities_distribution": {
-      "launch-standalone": 315,
-      "launch-ehr": 315,
-      "client-public": 315,
-      "client-confidential-symmetric": 315,
-      "client-confidential-asymmetric": 315,
-      "sso-openid-connect": 315,
-      "context-banner": 315,
-      "context-style": 315,
-      "context-standalone-encounter": 315,
-      "context-standalone-patient": 315,
-      "context-ehr-encounter": 315,
-      "context-ehr-patient": 315,
-      "permission-offline": 315,
-      "permission-patient": 315,
-      "permission-user": 315,
-      "authorize-post": 307,
-      "permission-v1": 307,
-      "permission-v2": 307
+      "launch-standalone": 311,
+      "launch-ehr": 311,
+      "client-public": 311,
+      "client-confidential-symmetric": 311,
+      "client-confidential-asymmetric": 311,
+      "sso-openid-connect": 311,
+      "context-banner": 311,
+      "context-style": 311,
+      "context-standalone-encounter": 311,
+      "context-standalone-patient": 311,
+      "context-ehr-encounter": 311,
+      "context-ehr-patient": 311,
+      "permission-offline": 311,
+      "permission-patient": 311,
+      "permission-user": 311,
+      "authorize-post": 302,
+      "permission-v1": 302,
+      "permission-v2": 302
     },
     "scope_count_distribution": {
-      "400-599": 277,
-      "600+": 30,
-      "0": 8
+      "400-599": 265,
+      "600+": 37,
+      "0": 9
     },
     "token_endpoint_auth_methods_distribution": {
-      "[\"client_secret_basic\", \"client_secret_post\", \"private_key_jwt\"]": 315
+      "[\"client_secret_basic\", \"client_secret_post\", \"private_key_jwt\"]": 311
     },
     "code_challenge_methods_distribution": {
-      "[\"S256\"]": 315
+      "[\"S256\"]": 311
     }
   },
   "us_core_profile_support_rate": [
     {
       "profile_id": "us-core-allergyintolerance",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-careplan",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-careteam",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-diagnosticreport-lab",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-diagnosticreport-note",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-documentreference",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-encounter",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-goal",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-immunization",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-implantable-device",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-location",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-medicationrequest",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-observation-lab",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-organization",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-patient",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-practitioner",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-practitionerrole",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-procedure",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-provenance",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-pulse-oximetry",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-smokingstatus",
       "in_us_core_baseline": true,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-blood-pressure",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -4963,7 +4995,7 @@
       "profile_id": "us-core-bmi",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -4971,7 +5003,7 @@
       "profile_id": "us-core-body-height",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -4979,7 +5011,7 @@
       "profile_id": "us-core-body-temperature",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -4987,7 +5019,7 @@
       "profile_id": "us-core-body-weight",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -4995,7 +5027,7 @@
       "profile_id": "us-core-condition-encounter-diagnosis",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5003,7 +5035,7 @@
       "profile_id": "us-core-condition-problems-health-concerns",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5011,7 +5043,7 @@
       "profile_id": "us-core-coverage",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5019,7 +5051,7 @@
       "profile_id": "us-core-head-circumference",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5027,7 +5059,7 @@
       "profile_id": "us-core-heart-rate",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5035,7 +5067,7 @@
       "profile_id": "us-core-medication",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5043,7 +5075,7 @@
       "profile_id": "us-core-medicationdispense",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5051,7 +5083,7 @@
       "profile_id": "us-core-observation-clinical-result",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5059,7 +5091,7 @@
       "profile_id": "us-core-observation-occupation",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5067,7 +5099,7 @@
       "profile_id": "us-core-observation-pregnancyintent",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5075,7 +5107,7 @@
       "profile_id": "us-core-observation-pregnancystatus",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5083,7 +5115,7 @@
       "profile_id": "us-core-observation-screening-assessment",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5091,7 +5123,7 @@
       "profile_id": "us-core-observation-sexual-orientation",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5099,7 +5131,7 @@
       "profile_id": "us-core-questionnaireresponse",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5107,7 +5139,7 @@
       "profile_id": "us-core-relatedperson",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5115,7 +5147,7 @@
       "profile_id": "us-core-respiratory-rate",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5123,7 +5155,7 @@
       "profile_id": "us-core-servicerequest",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5131,7 +5163,7 @@
       "profile_id": "us-core-simple-observation",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5139,7 +5171,7 @@
       "profile_id": "us-core-specimen",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
@@ -5147,549 +5179,500 @@
       "profile_id": "us-core-vital-signs",
       "in_us_core_baseline": true,
       "customers_advertising": 0,
-      "customers_with_capstmt": 312,
+      "customers_with_capstmt": 314,
       "fraction": 0.0,
       "absent_in_modal_cluster": true
     },
     {
       "profile_id": "bmi",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "bodyheight",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "bodytemp",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "bodyweight",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "bp",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "head-occipital-frontal-circumference-percentile",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "headcircum",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "heartrate",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "oxygensat",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "pediatric-bmi-for-age",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "pediatric-weight-for-height",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "resprate",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "shareablevalueset",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "us-core-condition",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     },
     {
       "profile_id": "vitalspanel",
       "in_us_core_baseline": false,
-      "customers_advertising": 308,
-      "customers_with_capstmt": 312,
-      "fraction": 0.9872,
+      "customers_advertising": 309,
+      "customers_with_capstmt": 314,
+      "fraction": 0.9841,
       "absent_in_modal_cluster": false
     }
   ],
   "outlier_endpoints": [
     {
-      "endpoint_id": "ehimtrestapi-live.hhsc.org_v1_uscore_R4",
-      "address": "https://ehimtrestapi-live.hhsc.org:443/v1/uscore/R4",
-      "managing_organization_name": "Hilo Benioff Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "eloh-mapilive.primehealthcare.com_v1_uscore_R4",
-      "address": "https://eloh-mapilive.primehealthcare.com:443/v1/uscore/R4",
-      "managing_organization_name": "East Liverpool City Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live.bmcf.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live.bmcf.com:443/v1/uscore/R4",
-      "managing_organization_name": "Baylor Scott and White Medical Center-Frisco",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live001.holyokehealth.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live001.holyokehealth.com/v1/uscore/R4",
-      "managing_organization_name": "Holyoke Medical Center, Inc.",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.amccares.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.amccares.org:443/v1/uscore/R4",
-      "managing_organization_name": "Adirondack Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.blythedale.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.blythedale.org:443/v1/uscore/R4",
-      "managing_organization_name": "Blythedale Children's Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.crmcinc.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.crmcinc.org:443/v1/uscore/R4",
-      "managing_organization_name": "Coffeyville Regional Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.emersonhosp.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.emersonhosp.org:443/v1/uscore/R4",
-      "managing_organization_name": "Emerson Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.flhealth.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.flhealth.org:443/v1/uscore/R4",
-      "managing_organization_name": "Finger Lakes Healthcare",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.granvillemedical.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.granvillemedical.com:443/v1/uscore/R4",
-      "managing_organization_name": "Granville Health System",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.hscbpr.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.hscbpr.org:443/v1/uscore/R4",
-      "managing_organization_name": "Hospital San Carlos Borromeo",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.interiorhealth.ca_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.interiorhealth.ca:443/v1/uscore/R4",
-      "managing_organization_name": "Interior Health Authority",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.kdmc.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.kdmc.org:443/v1/uscore/R4",
-      "managing_organization_name": "King's Daughters Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.kirbyhealth.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.kirbyhealth.org:443/v1/uscore/R4",
-      "managing_organization_name": "Kirby Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.lanermc.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.lanermc.org:443/v1/uscore/R4",
-      "managing_organization_name": "Lane Regional Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.lawrencegeneral.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.lawrencegeneral.org:443/v1/uscore/R4",
-      "managing_organization_name": "Merrimack Health - Lawrence Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.lecomhealth.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.lecomhealth.com:443/v1/uscore/R4",
-      "managing_organization_name": "LECOM Health",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.lourdeshealth.net_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.lourdeshealth.net:443/v1/uscore/R4",
-      "managing_organization_name": "Lifepoint Corporate Services, General Partnership",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.mbhdq.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.mbhdq.com:443/v1/uscore/R4",
-      "managing_organization_name": "Marshall Browning Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.northbrookbhh.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.northbrookbhh.com:443/v1/uscore/R4",
-      "managing_organization_name": "Elmwood Hills Healthcare Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.orthoindy.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.orthoindy.com:443/v1/uscore/R4",
-      "managing_organization_name": "Indiana Orthopaedic Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.othellocommunityhospital.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.othellocommunityhospital.org/v1/uscore/R4",
-      "managing_organization_name": "Othello Community Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.petersonhealth.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.petersonhealth.com:443/v1/uscore/R4",
-      "managing_organization_name": "Peterson Regional Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.redlandshospital.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.redlandshospital.org:443/v1/uscore/R4",
-      "managing_organization_name": "Redlands Community Hospital",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.rmlsh.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.rmlsh.org:443/v1/uscore/R4",
-      "managing_organization_name": "RML Specialty",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.sampsonrmc.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.sampsonrmc.org:443/v1/uscore/R4",
-      "managing_organization_name": "Sampson Regional Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.svhealthcare.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.svhealthcare.org:443/v1/uscore/R4",
-      "managing_organization_name": "Dartmouth Health",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.united-medicalcenter.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.united-medicalcenter.com:443/v1/uscore/R4",
-      "managing_organization_name": "United Medical Center",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.via-christi.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.via-christi.org:443/v1/uscore/R4",
-      "managing_organization_name": "Ascension Via Christi Health System",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live02.lecomhealth.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live02.lecomhealth.com:443/v1/uscore/R4",
-      "managing_organization_name": "LECOM Health",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live03.via-christi.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live03.via-christi.org:443/v1/uscore/R4",
-      "managing_organization_name": "Ascension Health Resource and Supply Management Group, LLC",
-      "cluster_id": "meditech-cluster-B",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
       "endpoint_id": "mtapi-live01.southwoodshealth.com_v1_uscore_R4",
       "address": "https://mtapi-live01.southwoodshealth.com:443/v1/uscore/R4",
       "managing_organization_name": "Surgical Hospital at Southwoods",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapi-live.stillwater-medical.org_v1_uscore_R4",
       "address": "https://mtrestapi-live.stillwater-medical.org:443/v1/uscore/R4",
       "managing_organization_name": "Stillwater Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-expanselive.witham.org_v1_uscore_R4",
       "address": "https://mtrestapis-expanselive.witham.org:443/v1/uscore/R4",
       "managing_organization_name": "Witham Memorial Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-explive01.cchospital.net_v1_uscore_R4",
       "address": "https://mtrestapis-explive01.cchospital.net:443/v1/uscore/R4",
       "managing_organization_name": "Cherry County Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-explive01.hamptonregional.org_v1_uscore_R4",
       "address": "https://mtrestapis-explive01.hamptonregional.org:443/v1/uscore/R4",
       "managing_organization_name": "Hampton Regional Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live-e.grmedcenter.com_v1_uscore_R4",
       "address": "https://mtrestapis-live-e.grmedcenter.com/v1/uscore/R4",
       "managing_organization_name": "Guadalupe Regional Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.atchhosp.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.atchhosp.org:443/v1/uscore/R4",
       "managing_organization_name": "Amberwell Health",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.bristolhospital.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.bristolhospital.org/v1/uscore/R4",
       "managing_organization_name": "Bristol Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.brookshealth.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.brookshealth.org:443/v1/uscore/R4",
       "managing_organization_name": "Brooks Rehabilitation Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.cabinetpeaks.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.cabinetpeaks.org:443/v1/uscore/R4",
       "managing_organization_name": "Logan Health",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.chartercare.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.chartercare.org:443/v1/uscore/R4",
       "managing_organization_name": "CharterCARE Health of Rhode Island, Inc.",
-      "cluster_id": "meditech-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.colquittregional.com_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.colquittregional.com:443/v1/uscore/R4",
-      "managing_organization_name": "Colquitt Regional Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.ecmc.edu_v1_uscore_R4",
       "address": "https://mtrestapis-live01.ecmc.edu:443/v1/uscore/R4",
       "managing_organization_name": "Erie County Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.fcmcpa.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.fcmcpa.org:443/v1/uscore/R4",
       "managing_organization_name": "Fulton County Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.gaylord.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.gaylord.org:443/v1/uscore/R4",
       "managing_organization_name": "Gaylord Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.grahamhospital.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.grahamhospital.org/v1/uscore/R4",
       "managing_organization_name": "Graham Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.hmhosp.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.hmhosp.org/v1/uscore/R4",
       "managing_organization_name": "Harrison Memorial Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.krh.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.krh.org:443/v1/uscore/R4",
       "managing_organization_name": "Logan Health",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.mynmchealth.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.mynmchealth.org:443/v1/uscore/R4",
       "managing_organization_name": "NMC Health",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.nrh-ok.com_v1_uscore_R4",
       "address": "https://mtrestapis-live01.nrh-ok.com:443/v1/uscore/R4",
       "managing_organization_name": "Norman Regional Hospital",
-      "cluster_id": "meditech-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.oncologicopr.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.oncologicopr.org:443/v1/uscore/R4",
-      "managing_organization_name": "Liga Puertorriquena contra el Cancer",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.onslow.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.onslow.org:443/v1/uscore/R4",
       "managing_organization_name": "Onslow Memorial Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.salemregional.com_v1_uscore_R4",
       "address": "https://mtrestapis-live01.salemregional.com:443/v1/uscore/R4",
       "managing_organization_name": "Salem Regional Medical Center",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live01.steward.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.steward.org:443/v1/uscore/R4",
       "managing_organization_name": "Steward Health Care System LLC",
-      "cluster_id": "meditech-cluster-C",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.stlukehealthcare.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.stlukehealthcare.org:443/v1/uscore/R4",
-      "managing_organization_name": "Logan Health",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live02.avhnh.org_v1_uscore_R4",
       "address": "https://mtrestapis-live02.avhnh.org:443/v1/uscore/R4",
       "managing_organization_name": "Androscoggin Valley Hospital",
-      "cluster_id": "meditech-cluster-C",
+      "cluster_id": "meditech-cluster-B",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
       "endpoint_id": "mtrestapis-live02.mmc-pr.com_v1_uscore_R4",
       "address": "https://mtrestapis-live02.mmc-pr.com:443/v1/uscore/R4",
       "managing_organization_name": "Manati Medical Center",
+      "cluster_id": "meditech-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live04.steward.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live04.steward.org:443/v1/uscore/R4",
+      "managing_organization_name": "Steward Health Care System LLC",
+      "cluster_id": "meditech-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live05.steward.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live05.steward.org:443/v1/uscore/R4",
+      "managing_organization_name": "Steward Health Care System LLC",
+      "cluster_id": "meditech-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live06.steward.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live06.steward.org:443/v1/uscore/R4",
+      "managing_organization_name": "Steward Health Care System LLC",
+      "cluster_id": "meditech-cluster-B",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "cvmc-mapilive.primehealthcare.com_v1_uscore_R4",
+      "address": "https://cvmc-mapilive.primehealthcare.com:443/v1/uscore/R4",
+      "managing_organization_name": "Chino Valley Medical Center",
       "cluster_id": "meditech-cluster-C",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
-      "endpoint_id": "mtrestapis-live02.steward.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live02.steward.org:443/v1/uscore/R4",
-      "managing_organization_name": "Steward Health Care System LLC",
+      "endpoint_id": "eloh-mapilive.primehealthcare.com_v1_uscore_R4",
+      "address": "https://eloh-mapilive.primehealthcare.com:443/v1/uscore/R4",
+      "managing_organization_name": "East Liverpool City Hospital",
       "cluster_id": "meditech-cluster-C",
       "deviation_summary": "shape differs but profile sets match"
     },
     {
-      "endpoint_id": "mtrestapis-live03.steward.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live03.steward.org:443/v1/uscore/R4",
-      "managing_organization_name": "Steward Health Care System LLC",
+      "endpoint_id": "mtrestapis-live.bmcf.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live.bmcf.com:443/v1/uscore/R4",
+      "managing_organization_name": "Baylor Scott and White Medical Center-Frisco",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.amccares.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.amccares.org:443/v1/uscore/R4",
+      "managing_organization_name": "Adirondack Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.blythedale.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.blythedale.org:443/v1/uscore/R4",
+      "managing_organization_name": "Blythedale Children's Hospital",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.crmcinc.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.crmcinc.org:443/v1/uscore/R4",
+      "managing_organization_name": "Coffeyville Regional Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.emersonhosp.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.emersonhosp.org:443/v1/uscore/R4",
+      "managing_organization_name": "Emerson Hospital",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.granvillemedical.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.granvillemedical.com:443/v1/uscore/R4",
+      "managing_organization_name": "Granville Health System",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.hscbpr.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.hscbpr.org:443/v1/uscore/R4",
+      "managing_organization_name": "Hospital San Carlos Borromeo",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.interiorhealth.ca_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.interiorhealth.ca:443/v1/uscore/R4",
+      "managing_organization_name": "Interior Health Authority",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.kirbyhealth.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.kirbyhealth.org:443/v1/uscore/R4",
+      "managing_organization_name": "Kirby Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.lanermc.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.lanermc.org:443/v1/uscore/R4",
+      "managing_organization_name": "Lane Regional Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.lecomhealth.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.lecomhealth.com:443/v1/uscore/R4",
+      "managing_organization_name": "LECOM Health",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.lourdeshealth.net_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.lourdeshealth.net:443/v1/uscore/R4",
+      "managing_organization_name": "Lifepoint Corporate Services, General Partnership",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.mbhdq.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.mbhdq.com:443/v1/uscore/R4",
+      "managing_organization_name": "Marshall Browning Hospital",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.northbrookbhh.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.northbrookbhh.com:443/v1/uscore/R4",
+      "managing_organization_name": "Elmwood Hills Healthcare Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.othellocommunityhospital.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.othellocommunityhospital.org/v1/uscore/R4",
+      "managing_organization_name": "Othello Community Hospital",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.petersonhealth.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.petersonhealth.com:443/v1/uscore/R4",
+      "managing_organization_name": "Peterson Regional Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.redlandshospital.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.redlandshospital.org:443/v1/uscore/R4",
+      "managing_organization_name": "Redlands Community Hospital",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.rmlsh.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.rmlsh.org:443/v1/uscore/R4",
+      "managing_organization_name": "RML Specialty",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.sampsonrmc.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.sampsonrmc.org:443/v1/uscore/R4",
+      "managing_organization_name": "Sampson Regional Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.svhealthcare.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.svhealthcare.org:443/v1/uscore/R4",
+      "managing_organization_name": "Dartmouth Health",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.united-medicalcenter.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.united-medicalcenter.com:443/v1/uscore/R4",
+      "managing_organization_name": "United Medical Center",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.via-christi.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.via-christi.org:443/v1/uscore/R4",
+      "managing_organization_name": "Ascension Via Christi Health System",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live02.lecomhealth.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live02.lecomhealth.com:443/v1/uscore/R4",
+      "managing_organization_name": "LECOM Health",
+      "cluster_id": "meditech-cluster-C",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live03.via-christi.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live03.via-christi.org:443/v1/uscore/R4",
+      "managing_organization_name": "Ascension Health Resource and Supply Management Group, LLC",
       "cluster_id": "meditech-cluster-C",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -5722,13 +5705,6 @@
       "deviation_summary": "shape differs but profile sets match"
     },
     {
-      "endpoint_id": "mtrestapis-explive01.warnerhospital.org_v1_uscore_R4",
-      "address": "https://mtrestapis-explive01.warnerhospital.org:443/v1/uscore/R4",
-      "managing_organization_name": "Warner Hospital and Health Services",
-      "cluster_id": "meditech-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
       "endpoint_id": "mtrestapis-live01.bmhsc.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.bmhsc.org:443/v1/uscore/R4",
       "managing_organization_name": "Beaufort County Memorial Hospital",
@@ -5746,13 +5722,6 @@
       "endpoint_id": "mtrestapis-live01.emanatehealth.org_v1_uscore_R4",
       "address": "https://mtrestapis-live01.emanatehealth.org:443/v1/uscore/R4",
       "managing_organization_name": "Emanate Health",
-      "cluster_id": "meditech-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.emhealth.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.emhealth.org:443/v1/uscore/R4",
-      "managing_organization_name": "Ephraim McDowell Health, Inc.",
       "cluster_id": "meditech-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -5788,13 +5757,6 @@
       "endpoint_id": "mtrestapis-live01.med.doctorshosp.com_v1_uscore_R4",
       "address": "https://mtrestapis-live01.med.doctorshosp.com:443/v1/uscore/R4",
       "managing_organization_name": "Doctors Hospital (Expanse)",
-      "cluster_id": "meditech-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
-      "endpoint_id": "mtrestapis-live01.nmhcare.org_v1_uscore_R4",
-      "address": "https://mtrestapis-live01.nmhcare.org:443/v1/uscore/R4",
-      "managing_organization_name": "Northern Montana Hospital",
       "cluster_id": "meditech-cluster-D",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -5855,13 +5817,6 @@
       "deviation_summary": "shape differs but profile sets match"
     },
     {
-      "endpoint_id": "mtrestapis-mmh.app.medcity.net_v1_uscore_R4",
-      "address": "https://mtrestapis-mmh.app.medcity.net:443/v1/uscore/R4",
-      "managing_organization_name": "Massac Memorial Hospital",
-      "cluster_id": "meditech-cluster-D",
-      "deviation_summary": "shape differs but profile sets match"
-    },
-    {
       "endpoint_id": "mtrestapis-vab.app.medcity.net_v1_uscore_R4",
       "address": "https://mtrestapis-vab.app.medcity.net:443/v1/uscore/R4",
       "managing_organization_name": "HCA Healthcare",
@@ -5900,6 +5855,13 @@
       "endpoint_id": "mtrestapis-live01.sierra-view.com_v1_uscore_R4",
       "address": "https://mtrestapis-live01.sierra-view.com:443/v1/uscore/R4",
       "managing_organization_name": "Sierra View Local Health Care District dba Sierra View Medical Center",
+      "cluster_id": "meditech-cluster-E",
+      "deviation_summary": "shape differs but profile sets match"
+    },
+    {
+      "endpoint_id": "mtrestapis-live01.smedok.com_v1_uscore_R4",
+      "address": "https://mtrestapis-live01.smedok.com:443/v1/uscore/R4",
+      "managing_organization_name": "Summit Medical Center",
       "cluster_id": "meditech-cluster-E",
       "deviation_summary": "shape differs but profile sets match"
     },
@@ -5944,12 +5906,19 @@
       "managing_organization_name": "Woman's Hospital",
       "cluster_id": "meditech-cluster-F",
       "deviation_summary": "missing 36: bmi, bodyheight, bodytemp\u2026"
+    },
+    {
+      "endpoint_id": "mtrestapis-live02.via-christi.org_v1_uscore_R4",
+      "address": "https://mtrestapis-live02.via-christi.org:443/v1/uscore/R4",
+      "managing_organization_name": "Ascension Via Christi Hospital Pittsburg, Inc.",
+      "cluster_id": "meditech-cluster-F",
+      "deviation_summary": "missing 36: bmi, bodyheight, bodytemp\u2026"
     }
   ],
   "verification": {
-    "source_url": "tests/golden/production-fleet/meditech/2026-12-08",
-    "source_quote": "Aggregated from 312 CapabilityStatements harvested under tests/golden/production-fleet/meditech/2026-12-08/",
+    "source_url": "tests/golden/production-fleet/meditech/2026-12-21",
+    "source_quote": "Aggregated from 314 CapabilityStatements harvested under tests/golden/production-fleet/meditech/2026-12-21/",
     "verified_via": "meditech_production_fleet",
-    "verified_date": "2026-12-08"
+    "verified_date": "2026-12-21"
   }
 }
